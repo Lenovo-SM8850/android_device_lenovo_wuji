@@ -101,6 +101,8 @@
     <bool name="config_dozeAfterScreenOffByDefault">true</bool>
     <string name="config_dozeComponent" translatable="false">com.android.systemui/com.android.systemui.doze.DozeService</string>
     <item name="config_screenBrightnessDozeFloat" format="float" type="dimen">0.06667</item>
+    <bool name="config_telephony5gStandalone">true</bool>
+    <bool name="config_telephony5gNonStandalone">true</bool>
 
     <!-- Display cutout -->
     <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
