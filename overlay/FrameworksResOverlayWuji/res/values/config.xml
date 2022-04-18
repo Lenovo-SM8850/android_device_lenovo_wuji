@@ -98,6 +98,7 @@
     <integer name="config_screenBrightnessSettingDefault">51</integer>
 
     <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
+    <bool name="config_dozeAlwaysOnEnabled">false</bool>
     <bool name="config_dozeAfterScreenOffByDefault">true</bool>
     <string name="config_dozeComponent" translatable="false">com.android.systemui/com.android.systemui.doze.DozeService</string>
     <item name="config_screenBrightnessDozeFloat" format="float" type="dimen">0.06667</item>
