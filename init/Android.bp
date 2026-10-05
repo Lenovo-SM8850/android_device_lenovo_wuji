@@ -28,6 +28,14 @@ prebuilt_first_stage_ramdisk {
     install_in_root: true,
 }
 
+// NVT pen
+prebuilt_etc {
+    name: "init.baldur.pen.rc",
+    src: "init.baldur.pen.rc",
+    sub_dir: "init",
+    vendor: true,
+}
+
 prebuilt_etc {
     name: "ueventd.baldur.rc",
     filename: "ueventd.rc",
