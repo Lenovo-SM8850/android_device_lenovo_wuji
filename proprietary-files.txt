@@ -288,10 +288,6 @@ vendor/lib64/libdisplayqos.so
 vendor/lib64/libdpps.so
 vendor/lib64/libsdmextension.so
 
-# Display (HDR)
-vendor/lib64/libhdrdynamic.so
-vendor/lib64/libhdrdynamicootf.so
-
 # Display calibration
 vendor/etc/display/qdcm_calib_data_nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC.json
 vendor/etc/display/qdcm_calib_data_nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC_CPHY.json
@@ -399,9 +395,6 @@ vendor/etc/media_codecs_performance_canoe_v2_vendor.xml
 # Media (Codec2)
 vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy
 
-# Media SV DSP
-vendor/lib64/libsvswcpu.so
-
 # QCC
 vendor/bin/qcc-vendor
 
@@ -411,7 +404,6 @@ vendor/etc/modem_configs.xml
 vendor/etc/permissions/noRil/apq_excluded_telephony_features.xml
 vendor/etc/telephony_packages.xml
 vendor/lib64/lib-imsdcservice.so
-vendor/lib64/vendor.qti.qccvndhal_aidl-V2-ndk.so
 
 # Neural
 vendor/lib/rfsa/adsp/libQnnHtpV81.so
@@ -464,7 +456,6 @@ vendor/lib64/libqfdadapter.so
 vendor/lib64/libqpt.so
 vendor/lib64/libqsegnet.so
 vendor/lib64/libsn100u_fw.so
-vendor/lib64/libtflite_fd.so
 
 # QSEECOM
 vendor/lib64/libssdStaticHelper.so
