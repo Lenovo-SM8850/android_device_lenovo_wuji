@@ -687,16 +687,22 @@ vendor/lib64/libQshSession.so
 vendor/lib64/sensors.qsh.so
 
 # Sensors config
+vendor/etc/sensors/config/alana_fcal_mmc56x3x_0.json
 vendor/etc/sensors/config/json.lst
 vendor/etc/sensors/config/kaanapali_aw963xx_0.json
 vendor/etc/sensors/config/kaanapali_aw963xx_0_sar_register.json
 vendor/etc/sensors/config/kaanapali_bu52053nvx_0.json
 vendor/etc/sensors/config/kaanapali_icm536xx_0.json
 vendor/etc/sensors/config/kaanapali_lsm6dsv_0.json
+vendor/etc/sensors/config/kaanapali_lsm6dsv_1.json
 vendor/etc/sensors/config/kaanapali_mmc56x3x_0.json
+vendor/etc/sensors/config/kaanapali_mtp_mmc56x3x_0.json
 vendor/etc/sensors/config/kaanapali_qmc630x_0.json
+vendor/etc/sensors/config/kaanapali_stk3a5x_0.json
 vendor/etc/sensors/config/kaanapali_sx932x_0.json
 vendor/etc/sensors/config/kaanapali_tmd3765_0.json
+vendor/etc/sensors/config/molokai_mtp_mmc56x3x_0.json
+vendor/etc/sensors/javalibs/odpmanagerlib.jar
 
 # SmartPA calibration
 vendor/bin/aw882xx_cali
