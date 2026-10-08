@@ -48,6 +48,16 @@ on boot
 on property:vendor.display.lcd_density=640
    setprop dalvik.vm.heapgrowthlimit 512m
 
+service colorbin /vendor/bin/colorbin
+    class main
+    user system
+    group system
+    disabled
+    oneshot
+    seclabel u:r:colorbin:s0
+on post-fs
+    start colorbin
+
 on property:sys.lenovo.attestationkey=1
     setprop ro.odm.lenovo.attestationkey ${sys.lenovo.attestationkey}
 
