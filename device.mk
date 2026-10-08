@@ -34,6 +34,10 @@ PRODUCT_PACKAGES += \
     init.wuji.rc \
     ueventd.wuji.rc
 
+# Overlays
+PRODUCT_PACKAGES += \
+    FrameworksResTargetWuji
+
 # Pen
 PRODUCT_PACKAGES += \
     LenovoPenResTargetWuji
