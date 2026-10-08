@@ -327,7 +327,6 @@ vendor/bin/lowi-server
 vendor/lib64/vendor.qti.gnss-service.so
 
 # Media
-vendor/etc/media_canoe_v3/video_system_specs.json
 vendor/etc/media_codecs_canoe_v3.xml
 vendor/etc/media_codecs_canoe_v3_vendor.xml
 vendor/etc/media_codecs_performance_canoe_sku1_vendor.xml
