@@ -1,0 +1,15 @@
+# Panel color service
+type colorbin, domain;
+type colorbin_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(colorbin)
+
+allow colorbin self:capability { setgid setuid };
+allow colorbin mnt_vendor_file:dir search;
+allow colorbin mnt_vendor_file:file { read getattr open };
+set_prop(colorbin, vendor_color_prop)
+
+allow platform_app vendor_color_prop:file { read getattr map open };
+allow priv_app vendor_color_prop:file { read getattr map open };
+allow shell vendor_color_prop:file { read getattr map open };
+allow system_app vendor_color_prop:file { read getattr map open };
+allow system_server vendor_color_prop:file { read getattr map open };
