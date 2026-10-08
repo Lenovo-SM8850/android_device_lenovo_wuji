@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Match the stock visible AOD session duration, including while charging. -->
+    <integer name="config_dozeAodTimeoutMillis">6000</integer>
+</resources>
