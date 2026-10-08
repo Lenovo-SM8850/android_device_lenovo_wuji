@@ -110,6 +110,14 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/power/powerhint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.xml
 
+# Recovery
+PRODUCT_PACKAGES += \
+    libgdix_afe.recovery \
+    libgdix_tsa.recovery \
+    libgdix_tsc.recovery \
+    libgdix_tsd.recovery \
+    thpd-goodix-recovery
+
 # Sensors
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.sensor.accelerometer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/sku_whale/android.hardware.sensor.accelerometer.xml \
@@ -163,6 +171,10 @@ PRODUCT_BOOT_JARS += telephony-ext
 # Touch
 PRODUCT_PACKAGES += \
     LenovoTouchResTargetWuji \
+    libgdix_afe \
+    libgdix_tsa \
+    libgdix_tsc \
+    libgdix_tsd \
     thpd
 
 # Inherit from the common OEM chipset makefile.
