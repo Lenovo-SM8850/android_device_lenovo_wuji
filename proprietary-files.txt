@@ -561,6 +561,7 @@ vendor/lib64/rfs/dsp/libsvdsp.so
 # Performance
 vendor/etc/init/init.qccvendor.rc
 vendor/etc/init/vendor.qsap.mpamsvc.rc
+vendor/lib64/libsystem_health_mon2.so
 
 # Pinned native libraries
 vendor/bin/cnd
