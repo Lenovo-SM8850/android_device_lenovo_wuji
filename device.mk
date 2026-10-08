@@ -95,6 +95,7 @@ PRODUCT_PACKAGES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
+    CarrierConfigResOverlayWuji \
     FrameworksResOverlayWuji \
     FrameworksResTargetWuji \
     SettingsResOverlayWuji \
