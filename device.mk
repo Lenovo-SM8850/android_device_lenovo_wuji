@@ -152,6 +152,7 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Telephony
 PRODUCT_PACKAGES += \
+    LenovoMcfgLoader \
     extphonelib \
     extphonelib-product \
     extphonelib.xml \
@@ -167,7 +168,11 @@ PRODUCT_PACKAGES += \
     qti_telephony_hidl_wrapper_prd.xml \
     qti_telephony_utils.xml \
     qti_telephony_utils_prd.xml \
-    telephony-ext
+    telephony-ext \
+    vendor.lenovo.mcfg-loader \
+    vendor.lenovo.mcfg-restart
+
+$(call inherit-product, vendor/qcom/mcfg/mcfg-loader-vendor.mk)
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/permissions/privapp-permissions-com.qualcomm.qti.ims.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.qualcomm.qti.ims.xml \

@@ -3,3 +3,9 @@
 /vendor/bin/install_attest_key u:object_r:vendor_init-qti-keymaster-sh_exec:s0
 /vendor/bin/colorbin u:object_r:colorbin_exec:s0
 /mnt/vendor/persist/keybox(/.*)? u:object_r:vendor_persist_file:s0
+ifelse(target_build_variant, `user', `
+/vendor/bin/diag-router u:object_r:vendor_lenovo_diag_router_exec:s0
+')
+
+# Modem
+/sys/devices/platform/soc/4080000\.remoteproc-mss/remoteproc/remoteproc[0-9]+/state u:object_r:vendor_sysfs_mcfg_modem:s0
