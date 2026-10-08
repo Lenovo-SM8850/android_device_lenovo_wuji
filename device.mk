@@ -53,7 +53,8 @@ PRODUCT_PACKAGES += \
     FrameworksResOverlayWuji \
     FrameworksResTargetWuji \
     NexusLauncherResOverlayWuji \
-    SettingsResOverlayWuji
+    SettingsResOverlayWuji \
+    SystemUIResOverlayWuji
 
 # Pen
 PRODUCT_PACKAGES += \
