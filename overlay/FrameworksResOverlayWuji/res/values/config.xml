@@ -97,6 +97,9 @@
     <integer name="config_nightDisplayColorTemperatureMax">6480</integer>
     <integer name="config_screenBrightnessSettingDefault">51</integer>
 
+    <!-- Keep the panel's idle timing out of normal display use. -->
+    <integer name="config_minPhysicalRefreshRate">60</integer>
+
     <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
     <bool name="config_dozeAlwaysOnEnabled">false</bool>
     <bool name="config_dozeAfterScreenOffByDefault">true</bool>
