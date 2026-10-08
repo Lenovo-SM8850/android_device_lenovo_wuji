@@ -274,6 +274,7 @@ vendor/lib64/libqllengine.so
 
 # DSP modules
 vendor/lib64/rfs/dsp/libqsegnetengine_dsp_skel.so
+vendor/lib64/rfs/dsp/libvpp_frc.so
 
 # Fingerprint
 vendor/bin/hw/android.hardware.biometrics.fingerprint-service.gfcap
@@ -341,6 +342,7 @@ vendor/etc/media_profiles_canoe_v3.xml
 vendor/etc/media_profiles_vendor.xml
 vendor/lib64/libqc2vppfilter.so
 vendor/lib64/libvideooptfeature.so
+vendor/lib64/rfs/dsp/libvpp_gfrc_networks.so
 vendor/lib64/rfs/dsp/libvpp_svc_skel.so
 
 # Media configs
@@ -460,6 +462,7 @@ vendor/lib64/libQnnHtpV81Stub.so
 vendor/lib64/libQnnNetRunDirectV81Skel.so
 vendor/lib64/rfs/dsp/libnsp_ipc_cdsp_skel.so
 vendor/lib64/rfs/dsp/libnspextensioncopyprovider.so
+vendor/lib64/rfs/dsp/libnspextensionfrcprovider.so
 vendor/lib64/rfs/dsp/libnspextensiongenericqnnprovider.so
 vendor/lib64/rfs/dsp/libnspextensionsuperresolutionprovider.so
 vendor/lib64/rfs/dsp/libsvdsp.so
