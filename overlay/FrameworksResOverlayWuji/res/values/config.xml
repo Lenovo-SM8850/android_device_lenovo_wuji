@@ -110,4 +110,8 @@
          island. Its top is 2 dp higher here and its bottom stays where it was. -->
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M 16,23 A 16,16 0 1,1 -16,23 A 16,16 0 1,1 16,23 Z @dp</string>
 
+    <!-- IWLAN -->
+    <string name="config_qualified_networks_service_package" translatable="false">vendor.qti.iwlan</string>
+    <string name="config_wlan_data_service_package" translatable="false">vendor.qti.iwlan</string>
+    <string name="config_wlan_network_service_package" translatable="false">vendor.qti.iwlan</string>
 </resources>
