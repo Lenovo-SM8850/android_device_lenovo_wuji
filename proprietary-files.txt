@@ -361,6 +361,14 @@ vendor/firmware/arcface_ta.b07
 vendor/firmware/arcface_ta.b08
 vendor/firmware/arcface_ta.mdt
 
+# Fingerprint
+vendor/bin/hw/android.hardware.biometrics.fingerprint-service.gfcap
+vendor/etc/init/fingerprint-default.rc:vendor/etc/init/fingerprint-gfcap.rc
+vendor/etc/vintf/manifest/fingerprint-default.xml:vendor/etc/vintf/manifest/fingerprint-gfcap.xml
+vendor/lib64/hw/gf_fingerprint.default.so;FIX_SONAME
+vendor/lib64/libgoodixfingerprint.so
+vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint.cap.so
+
 # Security
 vendor/bin/hlosminkdaemon
 vendor/bin/hw/android.hardware.security.onekeymint-service-qti
@@ -646,6 +654,8 @@ vendor/lib64/libATFWD.so
 vendor/lib64/libCsecClient.so
 vendor/lib64/libQtiSocket.so
 vendor/lib64/libcne.so
+vendor/lib64/libgf_ca.so
+vendor/lib64/libgf_hal.so
 vendor/lib64/libhme.so
 vendor/lib64/liblqe.so
 vendor/lib64/libmfGhostDetection.so
@@ -791,7 +801,6 @@ vendor/lib64/libdisp-aba.so
 vendor/lib64/libeai_fixed.so
 vendor/lib64/libeai_float.so
 vendor/lib64/libqesdk_qshsession.so
-vendor/lib64/libqfp-service.so
 vendor/lib64/libqsh.so
 vendor/lib64/libqtnodes.so
 vendor/lib64/libsession_compress_config.so

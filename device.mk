@@ -82,6 +82,10 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/privacy_regions_offsets.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/privacy_regions_offsets.xml \
     $(LOCAL_PATH)/configs/display/sdm_display_resolution_extn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/sdm_display_resolution_extn.xml
 
+# Fingerprint
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
+
 # Init
 PRODUCT_PACKAGES += \
     init.wuji.rc \
@@ -176,6 +180,9 @@ PRODUCT_PACKAGES += \
     libgdix_tsc \
     libgdix_tsd \
     thpd
+
+# VINTF
+LENOVO_DEVICE_MANIFEST_FILES := $(LOCAL_PATH)/vintf/manifest_fingerprint.xml
 
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/lenovo/sm8850-common/common.mk)
