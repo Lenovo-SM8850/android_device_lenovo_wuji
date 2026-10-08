@@ -61,6 +61,10 @@ vendor/firmware/CAMERA_ICP_1.b20
 vendor/firmware/CAMERA_ICP_1.elf
 vendor/firmware/CAMERA_ICP_1.mbn
 vendor/firmware/CAMERA_ICP_1.mdt
+vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.netrani.bin
+vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.skyros.bin
+vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin
+vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin
 vendor/lib64/camera/com.qti.eeprom.gt24p128c2csli_imx766.so
 vendor/lib64/camera/com.qti.eeprom.irs2381c_polar.so
 vendor/lib64/camera/com.qti.eeprom.p24c256c_imx766.so
@@ -92,7 +96,10 @@ vendor/lib64/camera/com.qti.sensor.s5khp1s.so
 vendor/lib64/camera/com.qti.sensor.s5kjd1sp.so
 vendor/lib64/camera/com.qti.sensor.s5kjn5.so
 vendor/lib64/camera/com.qti.sensor.s5kjns_qtech_main.so
+vendor/lib64/camera/com.qti.sensor.sc820acs_ofilm_front.so
 vendor/lib64/camera/com.qti.sensormodule.s5kjns_qtech_main.bin
+vendor/lib64/camera/com.qti.sensormodule.sc820acs_ofilm_front.bin
+vendor/lib64/camera/com.qti.sensorsocmap.socid_map.bin
 vendor/lib64/camera/com.qti.tuned.default.canoe.bin
 vendor/lib64/camera/com.qti.tuned.molokai_default.bin
 vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx766.bin
@@ -100,6 +107,7 @@ vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx858.bin
 vendor/lib64/camera/com.qti.tuned.qtech_imx766.canoe.bin
 vendor/lib64/camera/com.qti.tuned.qtech_imx858.canoe.bin
 vendor/lib64/camera/com.qti.tuned.s5kjns_qtech_main.bin
+vendor/lib64/camera/com.qti.tuned.sc820acs_ofilm_front.bin
 vendor/lib64/camera/components/com.qti.eisv2.so
 vendor/lib64/camera/components/com.qti.eisv3.so
 vendor/lib64/camera/components/com.qti.hwcfg.bps.so
@@ -161,6 +169,7 @@ vendor/lib64/camera/components/libcamxdummysatsnapshotfusionwrapper.so
 vendor/lib64/camera/components/libcamxdummysatsoftwarefusionwrapper.so
 vendor/lib64/camera/components/libcamxdummysatwrapper.so
 vendor/lib64/camera/components/libcamxevainterface.so
+vendor/lib64/camera/fdconfigcpufd.bin
 vendor/lib64/com.qti.camx.chiiqutils.so
 vendor/lib64/com.qti.chifeaturecompatibility.so
 vendor/lib64/com.qti.chiusecaseselector.so
@@ -204,6 +213,7 @@ vendor/lib64/libcamxcslhw.so
 vendor/lib64/libcamxexternalformatutils.so
 vendor/lib64/libcamxfdengine.so
 vendor/lib64/libcamxhexlpservicebase.so
+vendor/lib64/libcamxhwlbpsdriver.so
 vendor/lib64/libcamxhwlfrontend.so
 vendor/lib64/libcamxhwlipedriver.so
 vendor/lib64/libcamximageformatutils.so
