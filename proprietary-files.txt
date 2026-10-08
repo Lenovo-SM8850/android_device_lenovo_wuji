@@ -370,12 +370,16 @@ vendor/lib64/libgoodixfingerprint.so
 vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint.cap.so
 
 # Security
+vendor/bin/activespu
 vendor/bin/hlosminkdaemon
+vendor/bin/hw/android.hardware.gatekeeper-rust-service-qti
 vendor/bin/hw/android.hardware.security.onekeymint-service-qti
 vendor/bin/qseecomd
 vendor/bin/qwes_cli
+vendor/etc/init/android.hardware.security.keymint-service-spu-qti.rc
 vendor/etc/init/hlosminkdaemon.rc
 vendor/etc/init/qseecomd.rc
+vendor/etc/vintf/manifest/android.hardware.secure_element.xml
 vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
 vendor/lib64/libGPMTEEC_vendor.so
 vendor/lib64/libGPTEE_vendor.so
@@ -386,6 +390,9 @@ vendor/lib64/libtee_provisioner_qti.so
 vendor/lib64/mediadrm/libpseudocryptoplugin.so
 
 # Firmware
+vendor/firmware/HYNIX_A003_3Dv9_UFS_4_1.bin
+vendor/firmware/SAVONA_V8_TLC_1Tb_UFS41_GENERAL_P20_FW00.bin
+vendor/firmware/SAVONA_V8_TLC_512Gb_UFS41_GENERAL_P20_FW00.bin
 vendor/firmware/evass.b00
 vendor/firmware/evass.b01
 vendor/firmware/evass.b02
@@ -395,6 +402,7 @@ vendor/firmware/evass.b09
 vendor/firmware/evass.b19
 vendor/firmware/evass.mbn
 vendor/firmware/evass.mdt
+vendor/firmware/ffu_config.txt
 vendor/firmware/gen80000_zap.mbn
 vendor/firmware/gen80200_zap.mbn
 vendor/firmware/vpu40_1v.mbn
