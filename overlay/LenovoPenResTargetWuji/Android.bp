@@ -3,6 +3,6 @@
 runtime_resource_overlay {
     resource_dirs: ["res"],
     device_specific: true,
-    name: "LenovoPenResTargetBaldur",
+    name: "LenovoPenResTargetWuji",
     defaults: ["//device/lenovo/sm8850-common:LenovoPenOverlayDefaults"],
 }

@@ -5,14 +5,13 @@
 // Device init
 
 prebuilt_etc {
-    name: "init.baldur.rc",
+    name: "init.wuji.rc",
     required: ["init.lenovo.rc"],
-    src: "init.baldur.rc",
+    src: "init.wuji.rc",
     sub_dir: "init/hw",
     vendor: true,
 }
 
-// Device fstab.
 prebuilt_etc {
     name: "fstab.qcom",
     src: "fstab.qcom",
@@ -28,32 +27,17 @@ prebuilt_first_stage_ramdisk {
     install_in_root: true,
 }
 
-// NVT pen
 prebuilt_etc {
-    name: "init.baldur.pen.rc",
-    src: "init.baldur.pen.rc",
-    sub_dir: "init",
-    vendor: true,
-}
-
-prebuilt_etc {
-    name: "ueventd.baldur.rc",
+    name: "ueventd.wuji.rc",
     filename: "ueventd.rc",
-    src: ":ueventd.baldur.rules",
+    src: ":ueventd.wuji.rules",
     device_specific: true,
 }
 
-prebuilt_etc {
-    name: "init.baldur.lcd.rc",
-    src: "init.baldur.lcd.rc",
-    sub_dir: "init",
-    vendor: true,
-}
-
 genrule {
-    name: "ueventd.baldur.rules",
+    name: "ueventd.wuji.rules",
     srcs: [
-        "ueventd.baldur.rc",
+        "ueventd.wuji.rc",
         "//device/lenovo/sm8850-common:ueventd.lenovo.rc",
     ],
     out: ["ueventd.rc"],

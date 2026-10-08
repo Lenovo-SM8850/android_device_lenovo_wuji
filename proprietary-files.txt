@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from baldur (TB323FU_CN_OPEN_USER_Q00020.0_A16_ZUXOS_2.0.12.088_ST_260610).
+## are from wuji (TB324ZC_CN_OPEN_USER_Q00029.0_A16_ZUXOS_2.0.10.262_ST_260919).
 
 # Audio
 vendor/etc/acdbdata/canoe_atp/ATP_acdb_cal.acdb
@@ -58,17 +58,12 @@ vendor/firmware/CAMERA_ICP_1.b20
 vendor/firmware/CAMERA_ICP_1.elf
 vendor/firmware/CAMERA_ICP_1.mbn
 vendor/firmware/CAMERA_ICP_1.mdt
-vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.netrani.bin
-vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.skyros.bin
-vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin
-vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin
 vendor/lib64/camera/com.qti.eeprom.gt24p128c2csli_imx766.so
 vendor/lib64/camera/com.qti.eeprom.irs2381c_polar.so
 vendor/lib64/camera/com.qti.eeprom.p24c256c_imx766.so
 vendor/lib64/camera/com.qti.eeprom.truly_cmb433.so
 vendor/lib64/camera/com.qti.ois.bu63169gwz.so
 vendor/lib64/camera/com.qti.ois.dw9784.so
-vendor/lib64/camera/com.qti.sensor.gc08a8_sunwin_front.so
 vendor/lib64/camera/com.qti.sensor.imx362.so
 vendor/lib64/camera/com.qti.sensor.imx363.so
 vendor/lib64/camera/com.qti.sensor.imx376.so
@@ -94,10 +89,8 @@ vendor/lib64/camera/com.qti.sensor.s5khp1s.so
 vendor/lib64/camera/com.qti.sensor.s5kjd1sp.so
 vendor/lib64/camera/com.qti.sensor.s5kjn5.so
 vendor/lib64/camera/com.qti.sensor.s5kjns_qtech_main.so
-vendor/lib64/camera/com.qti.sensormodule.gc08a8_sunwin_front.bin
 vendor/lib64/camera/com.qti.sensormodule.s5kjns_qtech_main.bin
 vendor/lib64/camera/com.qti.tuned.default.canoe.bin
-vendor/lib64/camera/com.qti.tuned.gc08a8_sunwin_front.bin
 vendor/lib64/camera/com.qti.tuned.molokai_default.bin
 vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx766.bin
 vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx858.bin
@@ -112,20 +105,15 @@ vendor/lib64/camera/components/com.qti.hwcfg.ipe.so
 vendor/lib64/camera/components/com.qti.hwcfg.mctfe.so
 vendor/lib64/camera/components/com.qti.hwcfg.ofe.so
 vendor/lib64/camera/components/com.qti.node.aon.so
-vendor/lib64/camera/components/com.qti.node.customhwnode.so
 vendor/lib64/camera/components/com.qti.node.depth.so
 vendor/lib64/camera/components/com.qti.node.depthprovider.so
 vendor/lib64/camera/components/com.qti.node.dewarp.so;DISABLE_DEPS
-vendor/lib64/camera/components/com.qti.node.dummydepth.so
 vendor/lib64/camera/components/com.qti.node.dummyrtb.so
-vendor/lib64/camera/components/com.qti.node.dummysat.so
 vendor/lib64/camera/components/com.qti.node.eisv2.so
 vendor/lib64/camera/components/com.qti.node.eisv3.so
 vendor/lib64/camera/components/com.qti.node.evadepth.so
 vendor/lib64/camera/components/com.qti.node.evaitof.so
 vendor/lib64/camera/components/com.qti.node.evawarp.so
-vendor/lib64/camera/components/com.qti.node.evs.so
-vendor/lib64/camera/components/com.qti.node.fcv.so
 vendor/lib64/camera/components/com.qti.node.fd.so
 vendor/lib64/camera/components/com.qti.node.frc.so
 vendor/lib64/camera/components/com.qti.node.gme.so
@@ -135,7 +123,6 @@ vendor/lib64/camera/components/com.qti.node.hdl.so
 vendor/lib64/camera/components/com.qti.node.hdr10pgen.so
 vendor/lib64/camera/components/com.qti.node.hdralign.so
 vendor/lib64/camera/components/com.qti.node.itofpreprocess.so
-vendor/lib64/camera/components/com.qti.node.lenovo.so
 vendor/lib64/camera/components/com.qti.node.mctfalign.so
 vendor/lib64/camera/components/com.qti.node.memcpy.so
 vendor/lib64/camera/components/com.qti.node.ml.so
@@ -144,13 +131,9 @@ vendor/lib64/camera/components/com.qti.node.multiport.so
 vendor/lib64/camera/components/com.qti.node.muxer.so
 vendor/lib64/camera/components/com.qti.node.qsatalign.so
 vendor/lib64/camera/components/com.qti.node.rectification.so
-vendor/lib64/camera/components/com.qti.node.remosaic.so
 vendor/lib64/camera/components/com.qti.node.sat.so
 vendor/lib64/camera/components/com.qti.node.seg.so
 vendor/lib64/camera/components/com.qti.node.signedjpeg.so
-vendor/lib64/camera/components/com.qti.node.spdepth.so
-vendor/lib64/camera/components/com.qti.node.stich.so
-vendor/lib64/camera/components/com.qti.node.superportraitvideo.so
 vendor/lib64/camera/components/com.qti.node.swaidenoiser.so
 vendor/lib64/camera/components/com.qti.node.swbestats.so
 vendor/lib64/camera/components/com.qti.node.swcac.so
@@ -158,40 +141,23 @@ vendor/lib64/camera/components/com.qti.node.swfusion.so
 vendor/lib64/camera/components/com.qti.node.swhme.so
 vendor/lib64/camera/components/com.qti.node.swlsc.so
 vendor/lib64/camera/components/com.qti.node.swmctf.so
-vendor/lib64/camera/components/com.qti.node.swmlremosaic.so
 vendor/lib64/camera/components/com.qti.node.swpdpc.so
-vendor/lib64/camera/components/com.qti.node.swpreprocess.so
-vendor/lib64/camera/components/com.qti.node.swregistration.so
 vendor/lib64/camera/components/com.qti.stats.aec.so
-vendor/lib64/camera/components/com.qti.stats.aecwrapper.so
 vendor/lib64/camera/components/com.qti.stats.aecxcore.so
 vendor/lib64/camera/components/com.qti.stats.af.so
 vendor/lib64/camera/components/com.qti.stats.afc.so
 vendor/lib64/camera/components/com.qti.stats.afd.so
-vendor/lib64/camera/components/com.qti.stats.afwrapper.so
 vendor/lib64/camera/components/com.qti.stats.asd.so
 vendor/lib64/camera/components/com.qti.stats.awb.so
 vendor/lib64/camera/components/com.qti.stats.awbr.so
-vendor/lib64/camera/components/com.qti.stats.awbwrapper.so
 vendor/lib64/camera/components/com.qti.stats.cnndriver.so
-vendor/lib64/camera/components/com.qti.stats.exampleaf.so
-vendor/lib64/camera/components/com.qti.stats.hafoverride.so
-vendor/lib64/camera/components/com.qti.stats.localhistogram.so
 vendor/lib64/camera/components/com.qti.stats.pdlib.so
-vendor/lib64/camera/components/com.qti.stats.pdlibsony.so
-vendor/lib64/camera/components/com.qti.stats.pdlibwrapper.so
-vendor/lib64/camera/components/com.qti.stats.roimixer.so
 vendor/lib64/camera/components/com.qti.stats.roimixerlib.so
 vendor/lib64/camera/components/com.qti.stats.tracker.so
-vendor/lib64/camera/components/com.qtistatic.stats.aec.so
-vendor/lib64/camera/components/com.qtistatic.stats.af.so
-vendor/lib64/camera/components/com.qtistatic.stats.awb.so
-vendor/lib64/camera/components/com.qtistatic.stats.pdlib.so
 vendor/lib64/camera/components/libcamxdummysatsnapshotfusionwrapper.so
 vendor/lib64/camera/components/libcamxdummysatsoftwarefusionwrapper.so
 vendor/lib64/camera/components/libcamxdummysatwrapper.so
 vendor/lib64/camera/components/libcamxevainterface.so
-vendor/lib64/camera/components/libdepthmapwrapper_itof.so
 vendor/lib64/com.qti.camx.chiiqutils.so
 vendor/lib64/com.qti.chifeaturecompatibility.so
 vendor/lib64/com.qti.chiusecaseselector.so
@@ -222,63 +188,84 @@ vendor/lib64/com.qti.feature2.serializer.so
 vendor/lib64/com.qti.feature2.statsregeneration.so
 vendor/lib64/com.qti.feature2.stub.so
 vendor/lib64/com.qti.feature2.swmf.so
-vendor/lib64/com.qti.platformsettings.sm8850.so
-vendor/lib64/com.qti.qseeutils.so
-vendor/lib64/com.qti.stats.common.so
-vendor/lib64/com.qualcomm.mcx.nonlinearmapper.so
 vendor/lib64/hw/camera.qcom.core.so
 vendor/lib64/hw/camera.qcom.sm8850.so
 vendor/lib64/hw/camera.qcom.so
 vendor/lib64/hw/com.qti.chi.offline.so
 vendor/lib64/hw/com.qti.chi.override.so
-vendor/lib64/libcamerabuffer.so
 vendor/lib64/libcamerapoweroptfeature.so
-vendor/lib64/libcamxasyncdumpmanager.so
 vendor/lib64/libcamxcommonutils.so
 vendor/lib64/libcamxcoreutils.so
 vendor/lib64/libcamxcsl.so
 vendor/lib64/libcamxcslhw.so
-vendor/lib64/libcamxdumpinforecorder.so
 vendor/lib64/libcamxexternalformatutils.so
 vendor/lib64/libcamxfdengine.so
 vendor/lib64/libcamxhexlpservicebase.so
 vendor/lib64/libcamxhwlfrontend.so
 vendor/lib64/libcamxhwlipedriver.so
-vendor/lib64/libcamxhwnodecontext.so
-vendor/lib64/libcamxhwquery.so
 vendor/lib64/libcamximageformatutils.so
 vendor/lib64/libcamxmetadata.so
-vendor/lib64/libcamxods.so
 vendor/lib64/libcamxofehwl.so
 vendor/lib64/libcamxofeswl.so
 vendor/lib64/libcamxqsatalgo.so
 vendor/lib64/libcamxsettingsmanager.so
-vendor/lib64/libcamxsocketclientutil.so
-vendor/lib64/libcamxsocketserverutil.so
 vendor/lib64/libcamxswispiqmodule.so
 vendor/lib64/libcamxswlipedriver.so
 vendor/lib64/libcamxvppservicebase.so
 vendor/lib64/libchicore.so
 vendor/lib64/libchifeature2.so
 vendor/lib64/libchinodeevautils.so
-vendor/lib64/libchinodehmeutils.so
-vendor/lib64/libcom.qti.chinodeutils.so
-vendor/lib64/libmmcamera_cac.so
-vendor/lib64/vendor.qti.hardware.camera.aon-service-impl.so
-
-# Camera ABI
-vendor/lib64/camera/components/com.qti.stats.haf.so
-vendor/lib64/libcamxtintlessalgo.so
-vendor/lib64/libisphwsetting.so
-
-# Camera algorithms
-vendor/lib64/libhme.so
 vendor/lib64/libipebpsstriping.so
 vendor/lib64/libipebpsstriping170.so
 vendor/lib64/libipebpsstriping480.so
-vendor/lib64/libofestriping.so
-vendor/lib64/libqfdadapter.so
-vendor/lib64/libqsegnet.so
+
+# Camera ABI
+vendor/lib64/camera/components/com.qti.node.customhwnode.so
+vendor/lib64/camera/components/com.qti.node.dummydepth.so
+vendor/lib64/camera/components/com.qti.node.dummysat.so
+vendor/lib64/camera/components/com.qti.node.evs.so
+vendor/lib64/camera/components/com.qti.node.fcv.so
+vendor/lib64/camera/components/com.qti.node.lenovo.so
+vendor/lib64/camera/components/com.qti.node.remosaic.so
+vendor/lib64/camera/components/com.qti.node.spdepth.so
+vendor/lib64/camera/components/com.qti.node.stich.so
+vendor/lib64/camera/components/com.qti.node.superportraitvideo.so
+vendor/lib64/camera/components/com.qti.node.swmlremosaic.so
+vendor/lib64/camera/components/com.qti.node.swpreprocess.so
+vendor/lib64/camera/components/com.qti.node.swregistration.so
+vendor/lib64/camera/components/com.qti.stats.aecwrapper.so
+vendor/lib64/camera/components/com.qti.stats.afwrapper.so
+vendor/lib64/camera/components/com.qti.stats.awbwrapper.so
+vendor/lib64/camera/components/com.qti.stats.exampleaf.so
+vendor/lib64/camera/components/com.qti.stats.haf.so
+vendor/lib64/camera/components/com.qti.stats.hafoverride.so
+vendor/lib64/camera/components/com.qti.stats.localhistogram.so
+vendor/lib64/camera/components/com.qti.stats.pdlibsony.so
+vendor/lib64/camera/components/com.qti.stats.pdlibwrapper.so
+vendor/lib64/camera/components/com.qti.stats.roimixer.so
+vendor/lib64/camera/components/com.qtistatic.stats.aec.so
+vendor/lib64/camera/components/com.qtistatic.stats.af.so
+vendor/lib64/camera/components/com.qtistatic.stats.awb.so
+vendor/lib64/camera/components/com.qtistatic.stats.pdlib.so
+vendor/lib64/camera/components/libdepthmapwrapper_itof.so
+vendor/lib64/com.qti.platformsettings.sm8850.so
+vendor/lib64/com.qti.qseeutils.so
+vendor/lib64/com.qti.stats.common.so
+vendor/lib64/com.qualcomm.mcx.nonlinearmapper.so
+vendor/lib64/libcamerabuffer.so
+vendor/lib64/libcamxasyncdumpmanager.so
+vendor/lib64/libcamxdumpinforecorder.so
+vendor/lib64/libcamxhwnodecontext.so
+vendor/lib64/libcamxhwquery.so
+vendor/lib64/libcamxods.so
+vendor/lib64/libcamxsocketclientutil.so
+vendor/lib64/libcamxsocketserverutil.so
+vendor/lib64/libcamxtintlessalgo.so
+vendor/lib64/libchinodehmeutils.so
+vendor/lib64/libcom.qti.chinodeutils.so
+vendor/lib64/libisphwsetting.so
+vendor/lib64/libmmcamera_cac.so
+vendor/lib64/vendor.qti.hardware.camera.aon-service-impl.so
 
 # Camera tuning
 vendor/lib64/com.qti.custom.settings.so
@@ -292,25 +279,22 @@ vendor/lib64/com.qualcomm.mcx.policy.sfl.so
 vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so
 vendor/lib64/libbitmlenginev2.so
 vendor/lib64/libhwliqinterface2.so
+vendor/lib64/libqfdservice.so
 vendor/lib64/libsiminputgenutil.so
 
 # Display
-vendor/bin/init.qcom.cabl.off.sh
-vendor/bin/init.qcom.cabl.sh
 vendor/lib64/libclstc_tm.so
 vendor/lib64/libdisplayqos.so
 vendor/lib64/libdpps.so
 vendor/lib64/libsdmextension.so
 
+# Display (HDR)
+vendor/lib64/libhdrdynamic.so
+vendor/lib64/libhdrdynamicootf.so
+
 # Display calibration
-vendor/etc/cablconfig.xml
-vendor/etc/display/SVIConfig.xml
-vendor/etc/display/panel_baldur_nt36523_csot_3k_dsc_vid_C3D_cali_p3.txt
-vendor/etc/display/panel_baldur_nt36523_csot_3k_dsc_vid_C3D_cali_srgb.txt
-vendor/etc/display/qdcm_calib_data_nt36523_3k_fhd_plus_165Hz_DPHY_video_panel.json
 vendor/etc/display/qdcm_calib_data_nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC.json
 vendor/etc/display/qdcm_calib_data_nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC_CPHY.json
-vendor/etc/displayconfig/display_id_4630946261688083603.xml
 vendor/etc/displayconfig/display_id_4630946850534658451.xml
 vendor/etc/displayconfig/display_id_4630947039571902850.xml
 vendor/etc/displayconfig/display_id_4630947039571902851.xml
@@ -321,10 +305,6 @@ vendor/lib/rfsa/adsp/capi_dofg_nn.so.1
 vendor/lib64/libmmfp.so
 vendor/lib64/libqll.so
 vendor/lib64/libqllengine.so
-
-# QSEECOM
-vendor/lib64/libssd.so
-vendor/lib64/libssdStaticHelper.so
 
 # DSP modules
 vendor/lib64/rfs/dsp/libqsegnetengine_dsp_skel.so
@@ -343,25 +323,17 @@ vendor/firmware/arcface_ta.mdt
 
 # Security
 vendor/bin/hlosminkdaemon
-vendor/bin/hw/android.hardware.gatekeeper-rust-service-qti
 vendor/bin/hw/android.hardware.security.onekeymint-service-qti
 vendor/bin/qseecomd
 vendor/bin/qwes_cli
-vendor/etc/init/android.hardware.security.keymint-service-spu-qti.rc
 vendor/etc/init/hlosminkdaemon.rc
 vendor/etc/init/qseecomd.rc
 vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
-vendor/lib64/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so
-vendor/lib64/libGPMTEEC_vendor.so
-vendor/lib64/libGPTEE_vendor.so
 vendor/lib64/libkeymasterprovision.so
 vendor/lib64/libqwes.so
 vendor/lib64/libspuprovisionids.so
 vendor/lib64/libtee_provisioner_qti.so
 vendor/lib64/mediadrm/libpseudocryptoplugin.so
-
-# Display firmware
-vendor/firmware/dcp.bin
 
 # Firmware
 vendor/firmware/evass.b00
@@ -375,10 +347,6 @@ vendor/firmware/evass.mbn
 vendor/firmware/evass.mdt
 vendor/firmware/gen80000_zap.mbn
 vendor/firmware/gen80200_zap.mbn
-vendor/firmware/vpu33_4v.mbn
-vendor/firmware/vpu33_4v_unsigned.mbn
-vendor/firmware/vpu35_4v.mbn
-vendor/firmware/vpu35_4v_unsigned.mbn
 vendor/firmware/vpu40_1v.mbn
 vendor/firmware/vpu40_1v_unsigned.mbn
 vendor/firmware/vpu40_2v.mbn
@@ -388,9 +356,6 @@ vendor/firmware/vpu40_2v_v1_unsigned.mbn
 
 # Widevine DRM
 vendor/lib64/liboemcrypto.so
-
-# Trusted execution environment connector
-vendor/lib64/vendor.qti.hardware.qteeconnector-V1-ndk.so
 
 # GPU
 vendor/etc/permissions/android.software.vulkan.deqp.level.xml
@@ -434,9 +399,11 @@ vendor/etc/media_codecs_performance_canoe_v2_vendor.xml
 # Media (Codec2)
 vendor/etc/seccomp_policy/codec2.vendor.base-arm64.policy
 
+# Media SV DSP
+vendor/lib64/libsvswcpu.so
+
 # QCC
 vendor/bin/qcc-vendor
-vendor/lib64/vendor.qti.qccvndhal_aidl-V1-ndk.so
 
 # Modem
 vendor/etc/data/dsi_config.xml
@@ -444,6 +411,7 @@ vendor/etc/modem_configs.xml
 vendor/etc/permissions/noRil/apq_excluded_telephony_features.xml
 vendor/etc/telephony_packages.xml
 vendor/lib64/lib-imsdcservice.so
+vendor/lib64/vendor.qti.qccvndhal_aidl-V2-ndk.so
 
 # Neural
 vendor/lib/rfsa/adsp/libQnnHtpV81.so
@@ -455,27 +423,23 @@ vendor/lib64/libQnnHtpNetRunExtensions.so
 vendor/lib64/libQnnHtpPrepare.so
 vendor/lib64/libQnnHtpV81Stub.so
 vendor/lib64/libQnnNetRunDirectV81Skel.so
-vendor/lib64/libqfdservice.so
 vendor/lib64/rfs/dsp/libnsp_ipc_cdsp_skel.so
 vendor/lib64/rfs/dsp/libnspextensioncopyprovider.so
 vendor/lib64/rfs/dsp/libnspextensiongenericqnnprovider.so
 vendor/lib64/rfs/dsp/libnspextensionsuperresolutionprovider.so
 vendor/lib64/rfs/dsp/libsvdsp.so
 
-# NFC
-vendor/lib64/libsn300u_fw.so
-
 # Performance
 vendor/etc/init/init.qccvendor.rc
 vendor/etc/init/vendor.qsap.mpamsvc.rc
 
 # Platform configuration
+vendor/etc/CHGPD.cfg
+vendor/etc/CHGPD_Baldur.cfg
 vendor/etc/backend_conf.xml
-vendor/etc/dcp_symbols/dcp.elf
 vendor/etc/hexlp/hexlpservice_boot_config.json
 vendor/etc/hexlp_unsigned/hexlpservice_boot_config.json
 vendor/etc/qcvm_config.json
-vendor/etc/qvirtmgr-vndr.json
 vendor/etc/seccomp_policy/hexlp.policy
 vendor/etc/seccomp_policy/qspm.policy
 vendor/etc/ssg/ta_config.json
@@ -487,19 +451,23 @@ vendor/etc/seccomp_policy/qwesd@2.0.policy
 vendor/bin/hw/vendor.lenovo.hardware.touchscreen-service
 vendor/bin/hw/vendor.qti.MemHal-service
 vendor/bin/init.qcom.post_boot.sh
-vendor/bin/init.qcom.svi.off.sh
-vendor/bin/init.qcom.svi.sh
 vendor/bin/init.qti.kernel.debug-canoe.sh
-vendor/bin/oemowninfo
-vendor/bin/profile_config_service.sh
 vendor/bin/qwesd
 vendor/bin/system_dlkm_modprobe.sh
 vendor/bin/vendor_modprobe.sh
 vendor/lib64/libCsecClient.so
+vendor/lib64/libhme.so
 vendor/lib64/libmfGhostDetection.so
+vendor/lib64/libofestriping.so
 vendor/lib64/libprekill.so
+vendor/lib64/libqfdadapter.so
 vendor/lib64/libqpt.so
+vendor/lib64/libqsegnet.so
 vendor/lib64/libsn100u_fw.so
+vendor/lib64/libtflite_fd.so
+
+# QSEECOM
+vendor/lib64/libssdStaticHelper.so
 
 # Power and perf
 vendor/bin/hw/android.hardware.powerstats-service.qti
@@ -523,10 +491,8 @@ vendor/etc/sensors/config/kaanapali_icm536xx_0.json
 vendor/etc/sensors/config/kaanapali_lsm6dsv_0.json
 vendor/etc/sensors/config/kaanapali_mmc56x3x_0.json
 vendor/etc/sensors/config/kaanapali_qmc630x_0.json
-vendor/etc/sensors/config/kaanapali_stk3acx_0.json
 vendor/etc/sensors/config/kaanapali_sx932x_0.json
 vendor/etc/sensors/config/kaanapali_tmd3765_0.json
-vendor/etc/sensors/javalibs/odpmanagerlib-aar
 
 # SmartPA calibration
 vendor/bin/aw882xx_cali
@@ -559,10 +525,6 @@ vendor/etc/thermal-engine_cpu_7.conf
 vendor/etc/thermal-engine_gpu_2.conf
 vendor/etc/thermal_user_case.conf
 
-# Touchscreen firmware
-vendor/firmware/novatek_ts_fw.bin
-vendor/firmware/novatek_ts_mp.bin
-
 # Time services
 vendor/app/TimeService/TimeService.apk
 
@@ -588,8 +550,6 @@ vendor/bin/spdaemon
 vendor/bin/vendor_cmd_tool
 vendor/bin/wifi_qos_daemon
 vendor/bin/xtwifi-client
-vendor/etc/CHGPD.cfg
-vendor/etc/CHGPD_Baldur.cfg
 vendor/etc/init/vendor.qti.hardware.vibrator.service.rc:vendor/etc/init/vendor.qti.hardware.vibrator.service-lenovo.rc
 vendor/etc/init/vendor.qti.qspmhal-service.rc
 vendor/etc/mmi/layout/main.xml
@@ -616,15 +576,12 @@ vendor/lib64/libstream_compress.so
 vendor/lib64/libstream_pcm.so
 vendor/lib64/libvmfilexfer.so
 
+# NFC
+vendor/lib64/libsn300u_fw.so
+
 # WFD
 vendor/bin/wfdhdcphalservice
 
 # WLAN
-vendor/bin/setwlansardsi0.sh
-vendor/bin/setwlansardsi1.sh
-vendor/bin/setwlansardsi2.sh
-vendor/bin/setwlansardsi3.sh
-vendor/bin/setwlansardsi4.sh
 vendor/etc/wifi/kiwi_v2/WCNSS_qcom_cfg.ini
-vendor/etc/wifi/sar-vendor-cmd.xml
 vendor/etc/wifi/vendor_cmd.xml
