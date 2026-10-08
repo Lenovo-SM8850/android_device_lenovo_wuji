@@ -60,6 +60,11 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
     'vendor/lib64/camera/components/com.qti.node.dewarp.so': blob_fixup()
         .replace_needed('android.hardware.graphics.allocator-V1-ndk.so', 'android.hardware.graphics.allocator-V2-ndk.so'),
+    # The stock chmod +rw (0666 in init's mode grammar -> 07777 after the
+    # /dev/thp, /dev/input_agent nodes are created) overrides the 0660 set by
+    # hardware/lenovo/touch/thp/thpd.rc.  Drop the stock lines so our 0660 stays.
+    'vendor/etc/init/vendor.lenovo.hardware.touchscreen-service.rc': blob_fixup()
+        .regex_replace('    chmod \\+rw /dev/(?:input_agent|thp)\\n', ''),
     (
         'vendor/etc/media_codecs_canoe_v2_vendor.xml',
         'vendor/etc/media_codecs_performance_canoe_sku1_vendor.xml',

@@ -94,7 +94,8 @@ PRODUCT_PACKAGES += \
 
 # Pen
 PRODUCT_PACKAGES += \
-    LenovoPenResTargetWuji
+    LenovoPenResTargetWuji \
+    init.wuji.pen.rc
 
 # Perf
 PRODUCT_COPY_FILES += \
@@ -157,7 +158,8 @@ PRODUCT_BOOT_JARS += telephony-ext
 
 # Touch
 PRODUCT_PACKAGES += \
-    LenovoTouchResTargetWuji
+    LenovoTouchResTargetWuji \
+    thpd
 
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/lenovo/sm8850-common/common.mk)

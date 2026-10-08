@@ -28,6 +28,14 @@ prebuilt_first_stage_ramdisk {
 }
 
 prebuilt_etc {
+    name: "init.wuji.pen.rc",
+    vendor: true,
+    src: "init.wuji.pen.rc",
+    sub_dir: "init",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "ueventd.wuji.rc",
     filename: "ueventd.rc",
     src: ":ueventd.wuji.rules",
