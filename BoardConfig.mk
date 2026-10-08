@@ -14,55 +14,107 @@ TARGET_OTA_ASSERT_DEVICE := wuji,TB324ZC
 # Display
 TARGET_SCREEN_DENSITY := 360
 
+# Kernel
+BOOT_KERNEL_MODULES += libarc4.ko rfkill.ko
+
 # Kernel modules
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(filter-out hq_ptn3222_repeater.ko usb_f_rndis.ko,$(BOARD_VENDOR_KERNEL_MODULES_LOAD))
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),debugcc-alor.ko,\
+    camcc-chora.ko)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),qcom_lpm.ko,\
+    debugcc-chora.ko \
+    gpucc-chora.ko \
+    qcom-cpufreq-hw-debug.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),haptic.ko,\
-    hq_ptn3222_repeater.ko)
+    sgm.ko \
+    gt9976n_thp_core.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),hqsysfs.ko,\
-    nvt_36xxx.ko)
+    gf_tee.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),pci-msm-drv.ko,\
+    sar_swtp.ko \
     nvmem_qfprom.ko)
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),qcom-pmic-ecid.ko,\
-    fsa4480_sub_i2c.ko)
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),cpu_hotplug.ko,\
-    bcl_soc.ko)
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),phy-generic.ko,\
-    usb_f_rndis.ko)
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),wcd938x_dlkm.ko,\
-    spk_id_dlkm.ko)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),qptf.ko,\
+    lenovo_poweroff_charger_thermal.ko)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),qcom_pil_info.ko,\
+    qpnp-lcdb-regulator.ko)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),qcom_dynamic_ramoops.ko,\
+    qcom_cpuss_sleep_stats.ko)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),fsa4480_i2c.ko,\
+    wcd_usbss_i2c.ko)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),spi-msm-geni.ko,\
+    core_hang_detect.ko)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),nb7vpq904m.ko,\
+    phy-msm-snps-hs.ko \
+    phy-msm-snps-eusb2.ko)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),gh_ctrl.ko,\
+    qcom-spmi-wled.ko)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),lpass_bt_swr_dlkm.ko,\
+    wcd937x_dlkm.ko \
+    wcd937x_slave_dlkm.ko)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),camera.ko,\
+    wl2868c.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),qcedev-mod_dlkm.ko,\
     nxp-nci.ko)
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(filter-out cpu_phys_log_map.ko bcl_soc.ko,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD))
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD += \
-    qcom_dynamic_ramoops.ko \
-    qti_pmic_glink.ko \
-    qti_battery_charger.ko \
-    ucsi_qti_glink.ko \
-    repeater.ko \
-    hq_ptn3222_repeater.ko \
-    redriver.ko \
-    phy-msm-m31-eusb2.ko \
-    dwc3-msm.ko
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(filter-out cpu_phys_log_map.ko bcl_soc.ko lenovo_thermal_control.ko hq_ptn3222_repeater.ko wcd_usbss_i2c.ko usb_f_rndis.ko,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD))
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),goodix_ts.ko,\
+    qts.ko)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),evacc-canoe.ko,\
+    dispcc-chora.ko)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),gdsc-regulator.ko,\
+    gcc-chora.ko)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),videocc-canoe.ko,\
+    tcsrcc-chora.ko)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),clk-scmi.ko,\
+    videocc-chora.ko)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),msm_gpi.ko,\
+    qcom-cpufreq-hw.ko)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),qcom_scmi_vendor.ko,\
+    kryo_arm64_edac.ko)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),qnoc-qos.ko,\
+    qnoc-chora.ko)
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),pinctrl-canoe.ko,\
+    phy-qcom-ufs-qmp-v4-crow.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),evacc-canoe.ko,\
+    dispcc-chora.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),gdsc-regulator.ko,\
+    gcc-chora.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),videocc-canoe.ko,\
+    tcsrcc-chora.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),clk-scmi.ko,\
+    videocc-chora.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),msm_gpi.ko,\
+    qcom-cpufreq-hw.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),qcom_scmi_vendor.ko,\
+    kryo_arm64_edac.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),qnoc-qos.ko,\
+    qnoc-chora.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),pinctrl-canoe.ko,\
+    phy-qcom-ufs-qmp-v4-crow.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),debugcc-alor.ko,\
+    camcc-chora.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),qcom_lpm.ko,\
+    debugcc-chora.ko \
+    gpucc-chora.ko \
+    qcom-cpufreq-hw-debug.ko)
 BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),haptic.ko,\
-    hq_ptn3222_repeater.ko)
+    sgm.ko \
+    wl2868c.ko \
+    gt9976n_thp_core.ko)
 BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),hqsysfs.ko,\
-    nvt_36xxx.ko)
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),qcom-pmic-ecid.ko,\
-    fsa4480_sub_i2c.ko)
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),cpu_hotplug.ko,\
-    bcl_soc.ko)
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),phy-generic.ko,\
-    usb_f_rndis.ko)
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),hdcp_qseecom_dlkm.ko,\
-    cpu_phys_log_map.ko)
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),mac80211.ko,\
-    libarc4.ko)
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),smmu_proxy_dlkm.ko,\
-    rfkill.ko)
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD += \
-    wcd_usbss_i2c.ko \
-    qts.ko
+    gf_tee.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),nvmem_qfprom.ko,\
+    sar_swtp.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),qptf.ko,\
+    lenovo_poweroff_charger_thermal.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),qcom_pil_info.ko,\
+    qpnp-lcdb-regulator.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),qcom_dynamic_ramoops.ko,\
+    qcom_cpuss_sleep_stats.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),spi-msm-geni.ko,\
+    core_hang_detect.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),nb7vpq904m.ko,\
+    phy-msm-snps-hs.ko \
+    phy-msm-snps-eusb2.ko)
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD),gh_ctrl.ko,\
+    qcom-spmi-wled.ko)
 
 # Properties
 TARGET_PRODUCT_PROP += $(DEVICE_PATH)/properties/product.prop
