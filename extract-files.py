@@ -60,6 +60,13 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
     'vendor/lib64/camera/components/com.qti.node.dewarp.so': blob_fixup()
         .replace_needed('android.hardware.graphics.allocator-V1-ndk.so', 'android.hardware.graphics.allocator-V2-ndk.so'),
+    'vendor/etc/init/fingerprint-gfcap.rc': blob_fixup()
+        .regex_replace('    disabled\n',
+                       '    class hal\n'
+                       '    interface aidl android.hardware.biometrics.fingerprint.IFingerprint/default\n'
+                       '    interface aidl vendor.goodix.hardware.biometrics.fingerprint.cap.IGoodixFingerprintDaemon/default\n')
+        .regex_replace('0777', '0660')
+        .regex_replace('on property:sys.boot_completed=1\n    start vendor.fingerprint-gf\n', ''),
     # The stock chmod +rw (0666 in init's mode grammar -> 07777 after the
     # /dev/thp, /dev/input_agent nodes are created) overrides the 0660 set by
     # hardware/lenovo/touch/thp/thpd.rc.  Drop the stock lines so our 0660 stays.
