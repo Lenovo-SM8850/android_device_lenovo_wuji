@@ -1,5 +1,5 @@
 # Device identity
-ro.vendor.config.lgsi.project=baldur
+ro.vendor.config.lgsi.project=wuji
 
 # Display
 ro.vendor.display.cabl=2
