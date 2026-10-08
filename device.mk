@@ -92,6 +92,11 @@ PRODUCT_PACKAGES += \
     FrameworksResTargetWuji \
     TelephonyResOverlayWuji
 
+# Pen
+PRODUCT_PACKAGES += \
+    LenovoPenResTargetWuji \
+    init.wuji.pen.rc
+
 # Perf
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/perf/perfconfigstore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perfconfigstore.xml \
@@ -153,7 +158,8 @@ PRODUCT_BOOT_JARS += telephony-ext
 
 # Touch
 PRODUCT_PACKAGES += \
-    LenovoTouchResTargetWuji
+    LenovoTouchResTargetWuji \
+    thpd
 
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/lenovo/sm8850-common/common.mk)
