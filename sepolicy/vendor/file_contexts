@@ -1,1 +1,2 @@
+/data/vendor/arcsoft(/.*)? u:object_r:vendor_arcsoft_data_file:s0
 /vendor/bin/colorbin u:object_r:colorbin_exec:s0
