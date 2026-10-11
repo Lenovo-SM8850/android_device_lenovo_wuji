@@ -97,6 +97,9 @@ PRODUCT_PACKAGES += \
     LenovoPenResTargetWuji \
     init.wuji.pen.rc
 
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/input/Vendor_17ef_Product_622e.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Vendor_17ef_Product_622e.kl
+
 # Perf
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/perf/perfconfigstore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/perfconfigstore.xml \
