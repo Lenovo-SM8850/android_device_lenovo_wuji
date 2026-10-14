@@ -17,6 +17,7 @@ PRODUCT_COPY_FILES += \
 
 # Init
 PRODUCT_PACKAGES += \
+    init.baldur.lcd.rc \
     init.baldur.rc \
     ueventd.baldur.rc
 
