@@ -98,7 +98,8 @@ PRODUCT_PACKAGES += \
     init.wuji.pen.rc
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/input/Vendor_17ef_Product_622e.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Vendor_17ef_Product_622e.kl
+    $(LOCAL_PATH)/configs/input/Vendor_17ef_Product_622e.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Vendor_17ef_Product_622e.kl \
+    $(LOCAL_PATH)/configs/input/lenovo-stylus.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/lenovo-stylus.kl
 
 # Perf
 PRODUCT_COPY_FILES += \
