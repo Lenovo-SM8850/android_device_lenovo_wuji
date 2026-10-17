@@ -113,5 +113,6 @@
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M 16,23 A 16,16 0 1,1 -16,23 A 16,16 0 1,1 16,23 Z @dp</string>
 
     <!-- Evolution X -->
+    <bool name="config_supportSmart5G">true</bool>
     <string name="config_stockFingerprint" translatable="false">Lenovo/TB324ZC_PRC/TB324ZC:17/CQ2A.260712.001/ZUXOS_2.5.10.116_261126_PRC:user/release-keys</string>
 </resources>
