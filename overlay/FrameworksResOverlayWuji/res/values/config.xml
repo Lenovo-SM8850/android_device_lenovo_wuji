@@ -111,4 +111,7 @@
     <bool name="config_hideDisplayCutoutInLandscape">true</bool>
     <!-- Top raised 2 dp over stock to keep the camera ring covered; bottom matches stock. -->
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M 16,23 A 16,16 0 1,1 -16,23 A 16,16 0 1,1 16,23 Z @dp</string>
+
+    <!-- Synkaeon -->
+    <bool name="config_supportSmart5G">true</bool>
 </resources>
