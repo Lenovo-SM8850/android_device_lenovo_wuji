@@ -14,5 +14,6 @@
         <item>257</item>
         <item>300</item>
     </integer-array>
+    <bool name="config_show_pen_writing_haptics">true</bool>
     <integer name="config_network_scan_helper_max_search_time_sec">254</integer>
 </resources>
