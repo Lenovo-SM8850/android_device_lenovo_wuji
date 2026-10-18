@@ -60,6 +60,7 @@ $(call inherit-product, hardware/lenovo/overlay/qssi/qssi.mk)
 PRODUCT_PACKAGES += \
     FrameworksResOverlayWuji \
     FrameworksResTargetWuji \
+    NexusLauncherResOverlayWuji \
     SettingsResOverlayWuji
 
 # Pen
