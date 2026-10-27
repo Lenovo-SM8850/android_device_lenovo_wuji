@@ -39,6 +39,15 @@ blob_fixups: blob_fixups_user_type = {
                        '    interface aidl vendor.goodix.hardware.biometrics.fingerprint.cap.IGoodixFingerprintDaemon/default\n')
         .regex_replace('0777', '0660')
         .regex_replace('on property:sys.boot_completed=1\n    start vendor.fingerprint-gf\n', ''),
+    'vendor/etc/perf/perfboostsconfig.xml': blob_fixup()
+        .regex_replace('    </PerfBoost>\n',
+                       '\n'
+                       '        <!-- Expensive Rendering -->\n'
+                       '        <!-- GPU - min clock 342 MHz -->\n'
+                       '        <Config\n'
+                       '            Id="0x000010A5" Enable="true" Timeout="0" Target="canoe"\n'
+                       '            Resources="0x42830000, 342" />\n'
+                       '    </PerfBoost>\n'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
