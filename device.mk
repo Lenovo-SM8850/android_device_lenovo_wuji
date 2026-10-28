@@ -34,6 +34,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
 
+# Game performance
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/gameperf/gameperf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gameperf.xml
+
 # Init
 PRODUCT_PACKAGES += \
     init.kernel.post_boot-canoe_default_6_2.sh \
