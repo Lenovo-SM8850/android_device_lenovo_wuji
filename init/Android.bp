@@ -42,6 +42,13 @@ prebuilt_etc {
     device_specific: true,
 }
 
+sh_binary {
+    name: "init.kernel.post_boot-canoe_default_6_2.sh",
+    src: "init.kernel.post_boot-canoe_default_6_2.sh",
+    vendor: true,
+}
+
+
 genrule {
     name: "ueventd.wuji.rules",
     srcs: [
