@@ -831,9 +831,6 @@ vendor/lib64/libstream_compress.so
 vendor/lib64/libstream_pcm.so
 vendor/lib64/libvmfilexfer.so
 
-# NFC
-vendor/lib64/libsn300u_fw.so
-
 # WFD
 vendor/bin/wfdhdcphalservice
 

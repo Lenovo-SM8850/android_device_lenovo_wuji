@@ -52,8 +52,6 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$
     wcd937x_slave_dlkm.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),camera.ko,\
     wl2868c.ko)
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),qcedev-mod_dlkm.ko,\
-    nxp-nci.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_KERNEL_MODULES_LOAD),goodix_ts.ko,\
     qts.ko)
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(call lenovo-insert-kernel-modules-before,$(BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD),evacc-canoe.ko,\
