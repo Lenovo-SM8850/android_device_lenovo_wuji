@@ -64,6 +64,10 @@ PRODUCT_PACKAGES += \
     SettingsResOverlayWuji \
     SystemUIResOverlayWuji
 
+# The Settings resources add a drawable, which only a static overlay can do.
+DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay-lineage
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += $(LOCAL_PATH)/overlay-lineage
+
 # Pen
 PRODUCT_PACKAGES += \
     LenovoPenResTargetWuji \
