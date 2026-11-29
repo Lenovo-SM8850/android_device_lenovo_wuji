@@ -176,6 +176,9 @@ PRODUCT_PACKAGES += \
 # VINTF
 LENOVO_DEVICE_MANIFEST_FILES := $(LOCAL_PATH)/vintf/manifest_fingerprint.xml
 
+PRODUCT_PACKAGES += \
+    manifest_dmapconsent.xml
+
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/lenovo/sm8850-common/common.mk)
 
