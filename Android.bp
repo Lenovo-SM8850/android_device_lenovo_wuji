@@ -5,3 +5,9 @@
 
 soong_namespace {
 }
+
+vintf_fragment {
+    name: "manifest_dmapconsent.xml",
+    src: "vintf/manifest_dmapconsent.xml",
+    vendor: true,
+}
