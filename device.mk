@@ -173,6 +173,8 @@ PRODUCT_PACKAGES += init.kernel.post_boot-canoe_default_6_2.sh
 # VINTF
 DEVICE_MANIFEST_FILE += device/lenovo/wuji/vintf/manifest_canoe.xml
 
+PRODUCT_PACKAGES += manifest_dmapconsent.xml
+
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/lenovo/sm8850-common/common.mk)
 
