@@ -8,6 +8,7 @@
     <bool name="config_device_volte_available">true</bool>
     <bool name="config_device_vt_available">true</bool>
     <bool name="config_device_wfc_ims_available">true</bool>
+    <integer name="config_default_cellular_usage_setting">-1</integer>
 
 
 </resources>
