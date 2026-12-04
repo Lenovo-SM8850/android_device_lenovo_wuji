@@ -68,8 +68,12 @@ PRODUCT_COPY_FILES += \
 # Init
 PRODUCT_PACKAGES += \
     init.kernel.post_boot-canoe_default_6_2.sh \
+    init.qcrild.sh \
     init.wuji.rc \
-    ueventd.wuji.rc
+    start_subsys.sh \
+    system_dlkm_modprobe.sh \
+    ueventd.wuji.rc \
+    vendor_modprobe.sh
 
 # Overlays
 PRODUCT_PACKAGES += \

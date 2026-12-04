@@ -507,7 +507,6 @@ system_ext/priv-app/ims/ims.apk;PRESIGNED
 system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk;PRESIGNED
 vendor/bin/ccid_daemon_nr
 vendor/bin/hw/qcrilNrd
-vendor/bin/init.qcrild.sh
 vendor/etc/data/dsi_config.xml
 vendor/etc/init/qcrilNrd.rc
 vendor/etc/modem_configs.xml
@@ -680,9 +679,6 @@ vendor/bin/ks
 vendor/bin/qtigetprop
 vendor/bin/qtisetprop
 vendor/bin/qwesd
-vendor/bin/start_subsys.sh
-vendor/bin/system_dlkm_modprobe.sh
-vendor/bin/vendor_modprobe.sh
 vendor/gpu/kbc/sequence_manifest.bin
 vendor/gpu/kbc/unified_kbcs_32.bin
 vendor/gpu/kbc/unified_kbcs_64.bin
