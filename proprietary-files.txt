@@ -470,7 +470,6 @@ vendor/bin/lowi-server
 vendor/lib64/vendor.qti.gnss-service.so
 
 # Media
-vendor/bin/init.qti.media.sh
 vendor/etc/media_canoe_v3/video_system_specs.json
 vendor/etc/media_codecs_canoe_v3.xml
 vendor/etc/media_codecs_canoe_v3_vendor.xml
@@ -677,7 +676,6 @@ system/lib64/libgdix_tsc.so:vendor/lib64/libgdix_tsc.so;TRYSRCFIRST;EXTRACT_ONLY
 system/lib64/libgdix_tsd.so:vendor/lib64/libgdix_tsd.so;TRYSRCFIRST;EXTRACT_ONLY;FILEGROUP=libgdix_tsd_blob
 vendor/bin/hw/vendor.lenovo.hardware.touchscreen-service
 vendor/bin/hw/vendor.qti.MemHal-service
-vendor/bin/init.qcom.post_boot.sh
 vendor/bin/ks
 vendor/bin/qtigetprop
 vendor/bin/qtisetprop
@@ -809,7 +807,6 @@ vendor/bin/cnss-daemon
 vendor/bin/diag-router
 vendor/bin/hexlpservice
 vendor/bin/hw/vendor.qti.hardware.vibrator.service:vendor/bin/hw/vendor.qti.hardware.vibrator.service-lenovo
-vendor/bin/init.qti.qcv.sh
 vendor/bin/loadalgo
 vendor/bin/nvram_cc
 vendor/bin/port-bridge
