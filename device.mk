@@ -81,7 +81,6 @@ PRODUCT_PACKAGES += \
     FrameworksResOverlayWuji \
     FrameworksResTargetWuji \
     SettingsResOverlayWuji \
-    SystemUIResOverlayWuji \
     TelephonyResOverlayWuji
 
 # Pen
