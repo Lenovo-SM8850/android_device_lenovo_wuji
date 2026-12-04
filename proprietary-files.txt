@@ -678,7 +678,6 @@ system/lib64/libgdix_tsd.so:vendor/lib64/libgdix_tsd.so;TRYSRCFIRST;EXTRACT_ONLY
 vendor/bin/hw/vendor.lenovo.hardware.touchscreen-service
 vendor/bin/hw/vendor.qti.MemHal-service
 vendor/bin/init.qcom.post_boot.sh
-vendor/bin/init.qti.kernel.debug-canoe.sh
 vendor/bin/ks
 vendor/bin/qtigetprop
 vendor/bin/qtisetprop
@@ -810,8 +809,6 @@ vendor/bin/cnss-daemon
 vendor/bin/diag-router
 vendor/bin/hexlpservice
 vendor/bin/hw/vendor.qti.hardware.vibrator.service:vendor/bin/hw/vendor.qti.hardware.vibrator.service-lenovo
-vendor/bin/init.qti.kernel.debug.sh
-vendor/bin/init.qti.kernel.early_debug.sh
 vendor/bin/init.qti.qcv.sh
 vendor/bin/loadalgo
 vendor/bin/nvram_cc
