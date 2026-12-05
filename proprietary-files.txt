@@ -14,42 +14,14 @@ vendor/etc/init/install_attest_key.rc
 
 # Audio
 vendor/etc/DIAG_audio_07-07.cfg
-vendor/etc/acdbdata/alor_cdp/CDP_alor_acdb_cal.acdb
-vendor/etc/acdbdata/alor_cdp/CDP_alor_workspaceFileXml.qwsp
-vendor/etc/acdbdata/alor_mtp_wcd9378/MTP_alor_wcd9378_acdb_cal.acdb
-vendor/etc/acdbdata/alor_mtp_wcd9378/MTP_alor_wcd9378_workspaceFileXml.qwsp
-vendor/etc/acdbdata/alor_mtp_wcd939x/MTP_alor_wcd939x_acdb_cal.acdb
-vendor/etc/acdbdata/alor_mtp_wcd939x/MTP_alor_wcd939x_workspaceFileXml.qwsp
-vendor/etc/acdbdata/alor_qrd/QRD_alor_acdb_cal.acdb
-vendor/etc/acdbdata/alor_qrd/QRD_alor_workspaceFileXml.qwsp
-vendor/etc/acdbdata/canoe_atp/ATP_acdb_cal.acdb
-vendor/etc/acdbdata/canoe_atp/ATP_workspaceFileXml.qwsp
-vendor/etc/acdbdata/canoe_cdp/CDP_acdb_cal.acdb
-vendor/etc/acdbdata/canoe_cdp/CDP_workspaceFileXml.qwsp
-vendor/etc/acdbdata/canoe_cdp_wsa884x/CDP_wsa884x_acdb_cal.acdb
-vendor/etc/acdbdata/canoe_cdp_wsa884x/CDP_wsa884x_workspaceFileXml.qwsp
-vendor/etc/acdbdata/canoe_cdp_wsa885xi2s/CDP_wsa885xi2s_acdb_cal.acdb
-vendor/etc/acdbdata/canoe_cdp_wsa885xi2s/CDP_wsa885xi2s_workspaceFileXml.qwsp
-vendor/etc/acdbdata/canoe_mtp/MTP_acdb_cal.acdb
-vendor/etc/acdbdata/canoe_mtp/MTP_workspaceFileXml.qwsp
-vendor/etc/acdbdata/canoe_mtp_qmp/MTP_canoe_qmp_acdb_cal.acdb
-vendor/etc/acdbdata/canoe_mtp_qmp/MTP_canoe_qmp_workspaceFileXml.qwsp
-vendor/etc/acdbdata/canoe_mtp_wsa884x/MTP_canoe_wsa884x_acdb_cal.acdb
-vendor/etc/acdbdata/canoe_mtp_wsa884x/MTP_canoe_wsa884x_workspaceFileXml.qwsp
 vendor/etc/acdbdata/canoe_qrd/QRD_acdb_cal.acdb
 vendor/etc/acdbdata/canoe_qrd/QRD_workspaceFileXml.qwsp
-vendor/etc/acdbdata/canoe_qrd_wsa884x/QRD_canoe_wsa884x_acdb_cal.acdb
-vendor/etc/acdbdata/canoe_qrd_wsa884x/QRD_canoe_wsa884x_workspaceFileXml.qwsp
 vendor/etc/acdbdata/ffv_models/ffv__16.0.1.1_0.0__eai_5.7_enpu_v6.pmd
-vendor/etc/acdbdata/nn_ns_models/fai__4.40.1.10_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.8.1_0.0__19.0.1_0.0__eai_5.6.0_enpuv6.pmd
-vendor/etc/acdbdata/nn_ns_models/fai__4.40.1.11_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.8.1_1.0__19.0.1_1.0__eai_5.6.0_enpuv6.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.40.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__eai_5.11.0_enpuv6.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.40.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.8.1_1.0__19.0.1_1.0__eai_5.11.0_enpuv6.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.60.1.3_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_0.0__eai_5.11.0_enpuv6.pmd
-vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__19.0.1_1.0__eai_5.7.0_enpuv6.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__eai_5.11.0_enpuv6.pmd
-vendor/etc/audio/sku_whale/audio_effects_config_stub.xml
 vendor/etc/vintf/manifest/android.hardware.radio.voice.xml
 vendor/lib64/btaudio_offload_if.so
 vendor/lib64/libqcrilNrVoiceModule.so
@@ -66,66 +38,10 @@ vendor/lib64/hw/android.hardware.bluetooth.ranging@aidl-impl-qti.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@aidl-impl.so
 
 # Camera
-vendor/bin/camera-preamble.json
-vendor/firmware/CAMERA_ICP.b00
-vendor/firmware/CAMERA_ICP.b01
-vendor/firmware/CAMERA_ICP.b02
-vendor/firmware/CAMERA_ICP.b04
-vendor/firmware/CAMERA_ICP.b08
-vendor/firmware/CAMERA_ICP.b09
-vendor/firmware/CAMERA_ICP.b17
-vendor/firmware/CAMERA_ICP.b18
-vendor/firmware/CAMERA_ICP.b20
 vendor/firmware/CAMERA_ICP.elf
 vendor/firmware/CAMERA_ICP.mbn
-vendor/firmware/CAMERA_ICP.mdt
-vendor/firmware/CAMERA_ICP_1.b00
-vendor/firmware/CAMERA_ICP_1.b01
-vendor/firmware/CAMERA_ICP_1.b02
-vendor/firmware/CAMERA_ICP_1.b03
-vendor/firmware/CAMERA_ICP_1.b04
-vendor/firmware/CAMERA_ICP_1.b08
-vendor/firmware/CAMERA_ICP_1.b09
-vendor/firmware/CAMERA_ICP_1.b17
-vendor/firmware/CAMERA_ICP_1.b18
-vendor/firmware/CAMERA_ICP_1.b20
 vendor/firmware/CAMERA_ICP_1.elf
 vendor/firmware/CAMERA_ICP_1.mbn
-vendor/firmware/CAMERA_ICP_1.mdt
-vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.netrani.bin
-vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.skyros.bin
-vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin
-vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin
-vendor/lib64/camera/com.qti.eeprom.gt24p128c2csli_imx766.so
-vendor/lib64/camera/com.qti.eeprom.irs2381c_polar.so
-vendor/lib64/camera/com.qti.eeprom.p24c256c_imx766.so
-vendor/lib64/camera/com.qti.eeprom.truly_cmb433.so
-vendor/lib64/camera/com.qti.ois.bu63169gwz.so
-vendor/lib64/camera/com.qti.ois.dw9784.so
-vendor/lib64/camera/com.qti.sensor.imx362.so
-vendor/lib64/camera/com.qti.sensor.imx363.so
-vendor/lib64/camera/com.qti.sensor.imx376.so
-vendor/lib64/camera/com.qti.sensor.imx386.so
-vendor/lib64/camera/com.qti.sensor.imx476.so
-vendor/lib64/camera/com.qti.sensor.imx519.so
-vendor/lib64/camera/com.qti.sensor.imx858.so
-vendor/lib64/camera/com.qti.sensor.max7366_6dof.so
-vendor/lib64/camera/com.qti.sensor.max7366_eyetrack.so
-vendor/lib64/camera/com.qti.sensor.max7366_ov6211.so
-vendor/lib64/camera/com.qti.sensor.max7366_ov9282.so
-vendor/lib64/camera/com.qti.sensor.ov13855.so
-vendor/lib64/camera/com.qti.sensor.ov32c4c.so
-vendor/lib64/camera/com.qti.sensor.ov7251.so
-vendor/lib64/camera/com.qti.sensor.s5k2l7.so
-vendor/lib64/camera/com.qti.sensor.s5k33dxx.so
-vendor/lib64/camera/com.qti.sensor.s5k3m5.so
-vendor/lib64/camera/com.qti.sensor.s5k3p9.so
-vendor/lib64/camera/com.qti.sensor.s5k4h7.so
-vendor/lib64/camera/com.qti.sensor.s5k5e9yu05.so
-vendor/lib64/camera/com.qti.sensor.s5k5e9yx04.so
-vendor/lib64/camera/com.qti.sensor.s5khp1s.so
-vendor/lib64/camera/com.qti.sensor.s5kjd1sp.so
-vendor/lib64/camera/com.qti.sensor.s5kjn5.so
 vendor/lib64/camera/com.qti.sensor.s5kjns_qtech_main.so
 vendor/lib64/camera/com.qti.sensor.sc820acs_ofilm_front.so
 vendor/lib64/camera/com.qti.sensormodule.s5kjns_qtech_main.bin
@@ -133,10 +49,6 @@ vendor/lib64/camera/com.qti.sensormodule.sc820acs_ofilm_front.bin
 vendor/lib64/camera/com.qti.sensorsocmap.socid_map.bin
 vendor/lib64/camera/com.qti.tuned.default.canoe.bin
 vendor/lib64/camera/com.qti.tuned.molokai_default.bin
-vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx766.bin
-vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx858.bin
-vendor/lib64/camera/com.qti.tuned.qtech_imx766.canoe.bin
-vendor/lib64/camera/com.qti.tuned.qtech_imx858.canoe.bin
 vendor/lib64/camera/com.qti.tuned.s5kjns_qtech_main.bin
 vendor/lib64/camera/com.qti.tuned.sc820acs_ofilm_front.bin
 vendor/lib64/camera/components/com.qti.eisv2.so
@@ -302,7 +214,6 @@ vendor/lib64/libcamxdumpinforecorder.so
 vendor/lib64/libcamxhwnodecontext.so
 vendor/lib64/libcamxhwquery.so
 vendor/lib64/libcamxods.so
-vendor/lib64/libcamxsocketclientutil.so
 vendor/lib64/libcamxsocketserverutil.so
 vendor/lib64/libcamxtintlessalgo.so
 vendor/lib64/libchinodehmeutils.so
@@ -328,10 +239,6 @@ vendor/lib64/libsiminputgenutil.so
 
 # Display
 vendor/bin/colorbin
-vendor/etc/display/DPU1030.xml
-vendor/etc/display/DPU6100.xml
-vendor/etc/display/DPU870.xml
-vendor/etc/display/DPU920.xml
 vendor/lib64/libclstc_tm.so
 vendor/lib64/libdisplayqos.so
 vendor/lib64/libdpps.so
@@ -345,13 +252,8 @@ vendor/etc/display/panel_dsi_wuji_rm693a0_tianma_dsc_cmd_C3D_cali_srgb.txt
 vendor/etc/display/panel_dsi_wuji_rm693a0_tianma_dvt2_cmd_C3D_cali_p3.txt
 vendor/etc/display/panel_dsi_wuji_rm693a0_tianma_dvt2_cmd_C3D_cali_pcc.txt
 vendor/etc/display/panel_dsi_wuji_rm693a0_tianma_dvt2_cmd_C3D_cali_srgb.txt
-vendor/etc/display/qdcm_calib_data_ft8726_lcd_video_mode_dsi_focaltech_panel_with_DSC.json
 vendor/etc/display/qdcm_calib_data_rm693a0_amoled_cmd_mode_dsi_tianma_panel_with_DSC_10bit.json
 vendor/etc/display/qdcm_calib_data_rm693a0_amoled_cmd_mode_dsi_tianma_panel_with_DSC_10bit_dvt2.json
-vendor/etc/displayconfig/display_id_4630946850534658451.xml
-vendor/etc/displayconfig/display_id_4630947039571902850.xml
-vendor/etc/displayconfig/display_id_4630947039571902851.xml
-vendor/etc/displayconfig/display_id_4630947075271898515.xml
 
 # Dolby audio
 vendor/etc/dolby/dax-default.xml
@@ -394,7 +296,6 @@ vendor/lib64/libgoodixfingerprint.so
 vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint.cap.so
 
 # Security
-vendor/bin/activespu
 vendor/bin/hlosminkdaemon
 vendor/bin/hw/android.hardware.gatekeeper-rust-service-qti
 vendor/bin/hw/android.hardware.security.onekeymint-service-qti
@@ -405,41 +306,15 @@ vendor/etc/init/hlosminkdaemon.rc
 vendor/etc/init/qseecomd.rc
 vendor/etc/vintf/manifest/android.hardware.secure_element.xml
 vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
-vendor/lib64/libGPMTEEC_vendor.so
-vendor/lib64/libGPTEE_vendor.so
-vendor/lib64/libkeymasterprovision.so
 vendor/lib64/libqwes.so
-vendor/lib64/mediadrm/libpseudocryptoplugin.so
 
 # Firmware
-vendor/firmware/HYNIX_A003_3Dv9_UFS_4_1.bin
-vendor/firmware/SAVONA_V8_TLC_1Tb_UFS41_GENERAL_P20_FW00.bin
-vendor/firmware/SAVONA_V8_TLC_512Gb_UFS41_GENERAL_P20_FW00.bin
-vendor/firmware/evass.b00
-vendor/firmware/evass.b01
-vendor/firmware/evass.b02
-vendor/firmware/evass.b03
-vendor/firmware/evass.b08
-vendor/firmware/evass.b09
-vendor/firmware/evass.b19
 vendor/firmware/evass.mbn
-vendor/firmware/evass.mdt
-vendor/firmware/ffu_config.txt
 vendor/firmware/gen80000_zap.mbn
 vendor/firmware/gen80200_zap.mbn
-vendor/firmware/venus_unsigned.mbn
-vendor/firmware/venus_v6.mbn
-vendor/firmware/venus_v6_rsa.mbn
-vendor/firmware/venus_v7.mbn
-vendor/firmware/vpu20_1v.mbn
-vendor/firmware/vpu20_1v_unsigned.mbn
-vendor/firmware/vpu30_4v.mbn
 vendor/firmware/vpu40_1v.mbn
-vendor/firmware/vpu40_1v_unsigned.mbn
 vendor/firmware/vpu40_2v.mbn
-vendor/firmware/vpu40_2v_unsigned.mbn
 vendor/firmware/vpu40_2v_v1.mbn
-vendor/firmware/vpu40_2v_v1_unsigned.mbn
 
 # Widevine DRM
 vendor/lib64/liboemcrypto.so
@@ -451,7 +326,6 @@ vendor/lib64/libhmegpu.bin
 # Init
 vendor/etc/init/hexlpservice.rc
 vendor/etc/init/lowi-server.rc
-vendor/etc/init/yepdiag.rc
 
 # LED aw22xxx
 vendor/firmware/10_100_green.bin
@@ -501,11 +375,9 @@ system_ext/framework/qcrilhook.jar;MODULE=com.qualcomm.qcrilhook
 system_ext/priv-app/QtiTelephony/QtiTelephony.apk;PRESIGNED
 system_ext/priv-app/ims/ims.apk;PRESIGNED
 system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk;PRESIGNED
-vendor/bin/ccid_daemon_nr
 vendor/bin/hw/qcrilNrd
 vendor/etc/data/dsi_config.xml
 vendor/etc/init/qcrilNrd.rc
-vendor/etc/modem_configs.xml
 vendor/etc/permissions/noRil/apq_excluded_telephony_features.xml
 vendor/etc/qcril_database/upgrade/other/0000_initial_qcrilnr.sql;FILEGROUP=proprietary_rildb_other_sql_files
 vendor/etc/qcril_database/upgrade/other/0001_version_intro_qcrilnr.sql;FILEGROUP=proprietary_rildb_other_sql_files
@@ -517,7 +389,6 @@ vendor/etc/qcril_database/upgrade/other/0006_version_change_property_table_qcril
 vendor/etc/qcril_database/upgrade/other/0007_version_update_ecc_table_qcrilnr.sql;FILEGROUP=proprietary_rildb_other_sql_files
 vendor/etc/qcril_database/upgrade/other/0015_version_add_iccid_clir_pref_table.sql;FILEGROUP=proprietary_rildb_other_sql_files
 vendor/etc/seccomp_policy/qcrilnr@2.0.policy
-vendor/etc/telephony_packages.xml
 vendor/etc/vintf/manifest/android.hardware.radio.config.xml
 vendor/etc/vintf/manifest/android.hardware.radio.data.xml
 vendor/etc/vintf/manifest/android.hardware.radio.messaging.xml
@@ -547,8 +418,6 @@ vendor/lib64/libqcrilNrSmsModule.so
 vendor/lib64/libqcrilNrSocketModule.so
 vendor/lib64/libril-db.so
 vendor/lib64/libril-legacy.so
-vendor/lib64/libril-qc-ltedirectdisc.so
-vendor/lib64/libril-qc-radioconfig.so
 vendor/lib64/qcrilInterfaces.so
 vendor/lib64/qcrilIntermodulemsgs.so
 vendor/lib64/qcrilMarshal.so
@@ -566,7 +435,6 @@ vendor/lib64/qcrilNr_aidl_UimRemoteClient.so
 vendor/lib64/qcrilNr_aidl_UimRemoteServer.so
 vendor/lib64/qcrilNr_aidl_UimService.so
 vendor/lib64/qcrilNr_aidl_common.so
-vendor/lib64/qcril_client.so
 vendor/lib64/qcrild_libqcrilnr.so
 vendor/lib64/qcrild_libqcrilnrutils.so
 vendor/lib64/qtiril-utils.so
@@ -585,7 +453,6 @@ vendor/lib64/vendor.qti.hardware.radio.uim_remote_client-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.radio.uim_remote_server-V1-ndk.so
 
 # QMI
-vendor/lib64/libqmiextservices.so
 vendor/lib64/librilqmimiscservices.so
 vendor/lib64/qcrilNrQmiModule.so
 
@@ -595,7 +462,6 @@ vendor/lib/rfsa/adsp/libQnnHtpV81Skel.so
 vendor/lib/rfsa/adsp/libarc_htp_driver_skel.so
 vendor/lib64/libQnnGpu.so
 vendor/lib64/libQnnHtp.so
-vendor/lib64/libQnnHtpNetRunExtensions.so
 vendor/lib64/libQnnHtpPrepare.so
 vendor/lib64/libQnnHtpV81Stub.so
 vendor/lib64/libQnnNetRunDirectV81Skel.so
@@ -612,7 +478,6 @@ vendor/lib64/libsystem_health_mon2.so
 
 # Pinned native libraries
 vendor/bin/cnd
-vendor/bin/fm_qsoc_patches
 vendor/bin/ims-dataservice-daemon
 vendor/bin/ims_rtp_daemon
 vendor/bin/imsdaemon
@@ -630,8 +495,6 @@ vendor/etc/DOFG_PUBG.pmd
 vendor/etc/DOFG_XCPD.pmd
 vendor/etc/DOFG_YHTJ.pmd
 vendor/etc/DOFG_YJWJ.pmd
-vendor/etc/assets/usrimg
-vendor/etc/backend_conf.xml
 vendor/etc/hexlp/hexlpservice_boot_config.json
 vendor/etc/hexlp_unsigned/hexlpservice_boot_config.json
 vendor/etc/qcril_database/upgrade/config/0006.0_config.sql;FILEGROUP=proprietary_rildb_config_sql_files
@@ -659,7 +522,6 @@ vendor/etc/seccomp_policy/qspm.policy
 vendor/etc/ssg/ta_config.json
 
 # Platform HAL interfaces
-vendor/etc/seccomp_policy/atfwd@2.0.policy
 vendor/etc/seccomp_policy/qwesd@2.0.policy
 vendor/lib64/vendor.qti.hardware.data.connectionaidl-V1-ndk.so
 
@@ -670,15 +532,12 @@ system/lib64/libgdix_tsa.so:vendor/lib64/libgdix_tsa.so;TRYSRCFIRST;EXTRACT_ONLY
 system/lib64/libgdix_tsc.so:vendor/lib64/libgdix_tsc.so;TRYSRCFIRST;EXTRACT_ONLY;FILEGROUP=libgdix_tsc_blob
 system/lib64/libgdix_tsd.so:vendor/lib64/libgdix_tsd.so;TRYSRCFIRST;EXTRACT_ONLY;FILEGROUP=libgdix_tsd_blob
 vendor/bin/hw/vendor.qti.MemHal-service
-vendor/bin/ks
 vendor/bin/qtigetprop
 vendor/bin/qtisetprop
 vendor/bin/qwesd
 vendor/gpu/kbc/sequence_manifest.bin
-vendor/gpu/kbc/unified_kbcs_32.bin
 vendor/gpu/kbc/unified_kbcs_64.bin
 vendor/gpu/kbc/unified_ksqs.bin
-vendor/lib/cpufd_v1_2_0_32.bin
 vendor/lib64/cellularSecurityModule.so
 vendor/lib64/cpufd_v1_2_0.bin
 vendor/lib64/deviceInfoServiceModuleNr.so
@@ -696,23 +555,17 @@ vendor/lib64/libprekill.so
 vendor/lib64/libqfdadapter.so
 vendor/lib64/libqpt.so
 vendor/lib64/libqsegnet.so
-vendor/lib64/libqsegnetunittest.so
-vendor/lib64/libsn100u_fw.so
 vendor/lib64/libwqe.so
 vendor/lib64/qtiPeripheralMgr.so
 vendor/lib64/qtiwakelock.so
 vendor/lib64/vendor.libdpmctmgr.so
 vendor/lib64/vendor.libdpmframework.so
 
-# QSEECOM
-vendor/lib64/libssdStaticHelper.so
-
 # Platform VINTF
 vendor/etc/vintf/manifest/atfwd-saidl.xml
 vendor/etc/vintf/manifest/dataconnection-saidl.xml
 vendor/etc/vintf/manifest/deviceinfo-saidl.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.data.connectionaidl.xml
-vendor/etc/vintf/manifest_whale.xml
 
 # Power and perf
 vendor/bin/hw/android.hardware.powerstats-service.qti
@@ -743,11 +596,8 @@ vendor/etc/sensors/config/kaanapali_stk3a5x_0.json
 vendor/etc/sensors/config/kaanapali_sx932x_0.json
 vendor/etc/sensors/config/kaanapali_tmd3765_0.json
 vendor/etc/sensors/config/molokai_mtp_mmc56x3x_0.json
-vendor/etc/sensors/javalibs/odpmanagerlib.jar
 
 # SmartPA calibration
-vendor/bin/aw882xx_cali
-vendor/bin/smartpa_tool
 vendor/firmware/aw882xx_acf.bin
 
 # Thermal engine
@@ -758,7 +608,6 @@ vendor/etc/perf/factorsconfig.xml
 vendor/etc/perf/perfboostsconfig.xml
 vendor/etc/perf/qapeboostsconfig.xml
 vendor/etc/perf/targetconfig.xml
-vendor/etc/perf/testcommonresourceconfigs.xml
 vendor/etc/pwr/GamePowerOptFeature.xml
 vendor/etc/pwr/PSMPowerOptFeature.xml
 vendor/etc/thermal-engine_battery_0.conf
@@ -783,7 +632,6 @@ vendor/etc/thermal_user_case.conf
 vendor/firmware/goodix_config.bin
 vendor/firmware/goodix_config.cfgb
 vendor/firmware/goodix_firmware.bin
-vendor/firmware/goodix_test_limits.csv
 
 # Time services
 vendor/app/TimeService/TimeService.apk
@@ -798,34 +646,26 @@ vendor/bin/cnss-daemon
 vendor/bin/diag-router
 vendor/bin/hexlpservice
 vendor/bin/hw/vendor.qti.hardware.vibrator.service:vendor/bin/hw/vendor.qti.hardware.vibrator.service-lenovo
-vendor/bin/loadalgo
 vendor/bin/nvram_cc
 vendor/bin/port-bridge
 vendor/bin/sec_nvm
 vendor/bin/shsusrd
 vendor/bin/spdaemon
-vendor/bin/vendor_cmd_tool
 vendor/bin/wifi_qos_daemon
 vendor/bin/xtwifi-client
 vendor/etc/init/vendor.qti.hardware.vibrator.service.rc:vendor/etc/init/vendor.qti.hardware.vibrator.service-lenovo.rc
 vendor/etc/init/vendor.qti.qspmhal-service.rc
 vendor/etc/mmi/layout/main.xml
-vendor/etc/res/images/WQHD_1600_2560/charger/battery_fail.png
-vendor/etc/res/images/WQHD_1600_2560/charger/battery_scale.png
-vendor/etc/res/images/WQHD_1840_2944/charger/battery_fail.png
-vendor/etc/res/images/WQHD_1840_2944/charger/battery_scale.png
 vendor/etc/wifi/peach_v2/WCNSS_qcom_cfg.ini
 vendor/lib64/hw/qc_bcs_lib.so
 vendor/lib64/lib-rtpcore.so
 vendor/lib64/lib-rtpsl.so
-vendor/lib64/libLenovoNvram.so
 vendor/lib64/libdev_speaker.so
 vendor/lib64/libdisp-aba.so
 vendor/lib64/libeai_fixed.so
 vendor/lib64/libeai_float.so
 vendor/lib64/libqesdk_qshsession.so
 vendor/lib64/libqsh.so
-vendor/lib64/libqtnodes.so
 vendor/lib64/libsession_compress_config.so
 vendor/lib64/libsession_voice_config.so
 vendor/lib64/libssd.so
