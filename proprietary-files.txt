@@ -560,9 +560,6 @@ vendor/etc/init/qseecomd.rc
 vendor/etc/vintf/manifest/android.hardware.secure_element.xml
 vendor/lib64/libqwes.so
 
-# Sensor
-vendor/bin/sscrpcd
-
 # Sensors
 vendor/lib64/libQshSession.so
 vendor/lib64/sensors.qsh.so
