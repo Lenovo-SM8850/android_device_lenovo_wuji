@@ -320,7 +320,6 @@ vendor/firmware/vpu40_2v_v1.mbn
 vendor/lib64/liboemcrypto.so
 
 # GPU
-vendor/etc/permissions/android.software.vulkan.deqp.level.xml
 vendor/lib64/libhmegpu.bin
 
 # Init
