@@ -372,6 +372,7 @@ system_ext/app/imssettings/imssettings.apk:system_ext/priv-app/imssettings/imsse
 system_ext/etc/permissions/com.qti.dpmframework.xml
 system_ext/etc/permissions/dpmapi.xml
 system_ext/etc/permissions/qcrilhook.xml
+system_ext/etc/permissions/qti_permissions.xml
 system_ext/framework/com.qti.dpmframework.jar
 system_ext/framework/dpmapi.jar
 system_ext/framework/qcrilhook.jar;MODULE=com.qualcomm.qcrilhook
