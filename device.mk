@@ -43,11 +43,9 @@ PRODUCT_PACKAGES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
-    CarrierConfigResOverlayWuji \
     FrameworksResOverlayWuji \
     FrameworksResTargetWuji \
-    SettingsResOverlayWuji \
-    TelephonyResOverlayWuji
+    SettingsResOverlayWuji
 
 # Pen
 PRODUCT_PACKAGES += \
