@@ -42,12 +42,12 @@ PRODUCT_PACKAGES += \
     vendor_modprobe.sh
 
 # Overlays
+$(call inherit-product, hardware/lenovo/overlay/qssi/qssi.mk)
+
 PRODUCT_PACKAGES += \
-    CarrierConfigResOverlayWuji \
     FrameworksResOverlayWuji \
     FrameworksResTargetWuji \
-    SettingsResOverlayWuji \
-    TelephonyResOverlayWuji
+    SettingsResOverlayWuji
 
 # Pen
 PRODUCT_PACKAGES += \
