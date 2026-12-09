@@ -14,6 +14,10 @@ TARGET_OTA_ASSERT_DEVICE := wuji,TB324ZC
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := wuji_prc_consumer_5G
 
+# Camera
+include device/lenovo/zuicamera/BoardConfig.mk
+include vendor/lenovo/zuicamera/wuji/BoardConfigVendor.mk
+
 # Display
 TARGET_SCREEN_DENSITY := 360
 

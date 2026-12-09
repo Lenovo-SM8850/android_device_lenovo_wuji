@@ -16,6 +16,13 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/sku_canoe/resourcemanager_canoe_qrd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_canoe/resourcemanager_canoe_qrd.xml \
     $(LOCAL_PATH)/configs/audio/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml
 
+# Camera
+$(call inherit-product, device/lenovo/zuicamera/device.mk)
+$(call inherit-product, vendor/lenovo/zuicamera/wuji/wuji-vendor.mk)
+
+PRODUCT_PACKAGES += \
+    ZuiCameraResOverlayWuji
+
 # CNE
 PRODUCT_PACKAGES += \
     CneApp.libvndfwk_detect_jni.qti_vendor_symlink
