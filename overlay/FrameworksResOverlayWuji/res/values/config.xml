@@ -102,16 +102,9 @@
     <bool name="config_dozeAfterScreenOffByDefault">true</bool>
     <string name="config_dozeComponent" translatable="false">com.android.systemui/com.android.systemui.doze.DozeService</string>
     <item name="config_screenBrightnessDozeFloat" format="float" type="dimen">0.06667</item>
-    <bool name="config_telephony5gStandalone">true</bool>
-    <bool name="config_telephony5gNonStandalone">true</bool>
 
     <!-- Display cutout -->
     <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
     <!-- Top raised 2 dp over stock to keep the camera ring covered; bottom matches stock. -->
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M 16,23 A 16,16 0 1,1 -16,23 A 16,16 0 1,1 16,23 Z @dp</string>
-
-    <!-- IWLAN -->
-    <string name="config_qualified_networks_service_package" translatable="false">vendor.qti.iwlan</string>
-    <string name="config_wlan_data_service_package" translatable="false">vendor.qti.iwlan</string>
-    <string name="config_wlan_network_service_package" translatable="false">vendor.qti.iwlan</string>
 </resources>
