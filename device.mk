@@ -90,8 +90,11 @@ PRODUCT_PACKAGES += \
     qti_telephony_utils.xml \
     qti_telephony_utils_prd.xml \
     telephony-ext \
+    vendor.dpmd \
     vendor.lenovo.mcfg-loader \
     vendor.lenovo.mcfg-restart
+
+$(call soong_config_set_bool,lenovodpm,enabled,true)
 
 $(call inherit-product, vendor/qcom/mcfg/mcfg-loader-vendor.mk)
 
