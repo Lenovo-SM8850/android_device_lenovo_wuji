@@ -453,7 +453,6 @@ vendor/lib64/libsystem_health_mon2.so
 # Pinned native libraries
 vendor/bin/cnd
 vendor/bin/ims_rtp_daemon
-vendor/bin/imsdaemon
 vendor/lib64/libwms.so
 vendor/lib64/vendor.libdpmfdmgr.so
 vendor/lib64/vendor.libdpmtcm.so
