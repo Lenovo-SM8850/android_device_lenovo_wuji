@@ -234,7 +234,6 @@ vendor/lib64/libqfdservice.so
 vendor/lib64/libsiminputgenutil.so
 
 # Display
-vendor/bin/colorbin
 vendor/lib64/libclstc_tm.so
 vendor/lib64/libdisplayqos.so
 vendor/lib64/libdpps.so
