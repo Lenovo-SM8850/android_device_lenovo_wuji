@@ -563,6 +563,7 @@ vendor/etc/init/hlosminkdaemon.rc
 vendor/etc/init/qseecomd.rc
 vendor/etc/vintf/manifest/android.hardware.secure_element.xml
 vendor/lib64/libqwes.so
+vendor/lib64/libspukeymintprovision.so;DISABLE_DEPS
 
 # Sensors
 vendor/lib64/libQshSession.so
