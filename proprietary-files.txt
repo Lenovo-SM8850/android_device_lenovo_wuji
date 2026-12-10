@@ -284,7 +284,6 @@ vendor/firmware/arcface_ta.b08
 vendor/firmware/arcface_ta.mdt
 
 # Fingerprint
-vendor/bin/hw/android.hardware.biometrics.fingerprint-service.gfcap
 vendor/etc/init/fingerprint-default.rc:vendor/etc/init/fingerprint-gfcap.rc
 vendor/etc/vintf/manifest/fingerprint-default.xml:vendor/etc/vintf/manifest/fingerprint-gfcap.xml
 vendor/lib64/hw/gf_fingerprint.default.so;FIX_SONAME

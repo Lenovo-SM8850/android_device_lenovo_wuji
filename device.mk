@@ -28,6 +28,9 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/display_id_4630946653341585811.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946653341585811.xml
 
 # Fingerprint
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.fingerprint-service.gfcap
+
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.fingerprint.xml
 
@@ -111,8 +114,6 @@ PRODUCT_PACKAGES += \
     thpd
 
 # VINTF
-LENOVO_DEVICE_MANIFEST_FILES := $(LOCAL_PATH)/vintf/manifest_fingerprint.xml
-
 PRODUCT_PACKAGES += \
     manifest_dmapconsent.xml
 
