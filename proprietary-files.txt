@@ -16,11 +16,15 @@ vendor/etc/init/install_attest_key.rc
 vendor/etc/acdbdata/canoe_qrd/QRD_acdb_cal.acdb
 vendor/etc/acdbdata/canoe_qrd/QRD_workspaceFileXml.qwsp
 vendor/etc/acdbdata/ffv_models/ffv__16.0.1.1_0.0__eai_5.7_enpu_v6.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.40.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__eai_5.11.0_enpuv6.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.40.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.8.1_1.0__19.0.1_1.0__eai_5.11.0_enpuv6.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.60.1.3_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_0.0__eai_5.11.0_enpuv6.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__eai_5.11.0_enpuv6.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__4.8.21_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__8.0.3_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd
 vendor/etc/vintf/manifest/android.hardware.radio.voice.xml
 vendor/lib64/btaudio_offload_if.so
 vendor/lib64/libqcrilNrVoiceModule.so
