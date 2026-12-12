@@ -46,20 +46,23 @@ do
 
 	# Filter out modules in blocklist - we would see unnecessary errors otherwise
 	load_modules=$(sed = ${dir}/modules.load | sed 'N;s/\n/\t/' | sort -uk2 | sort -nk1 | cut -f2- | grep -w -v ${blocklist_expr} | grep -w -v ${audio_blocklist_expr})
-	first_module=$(echo ${load_modules} | cut -d " " -f1)
-	other_modules=$(echo ${load_modules} | cut -d " " -f2-)
-	if ! ${MODPROBE} -b -s -d ${dir} -a ${first_module} > /dev/null ; then
+	set -- ${load_modules}
+	[ "$#" -gt 0 ] || continue
+	if ! "${MODPROBE}" -b -s -d "${dir}" -a "$1" > /dev/null; then
+		echo "Cannot load $1 from ${dir}" >&2
 		continue
 	fi
-	# load modules individually in case one of them fails to init
-	for module in ${other_modules}; do
-		( ${MODPROBE} -b -d ${dir} -a ${module} > /dev/null ) &
-	done
+	shift
 
-	wait
+	# Keep one probe per module without losing completed jobs in the shell.
+	printf '%s\n' "$@" | xargs -r -P 0 -n 1 "${MODPROBE}" -b -d "${dir}" -a >/dev/null || {
+		echo "Failed to load vendor modules from ${dir}" >&2
+		exit 1
+	}
 
 	setprop vendor.all.modules.ready 1
-	exit 0
+	exit $?
 done
 
+echo "No usable vendor module list in ${POSSIBLE_DIRS}" >&2
 exit 1
