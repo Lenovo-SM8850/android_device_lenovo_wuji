@@ -612,9 +612,6 @@ vendor/etc/thermal-engine_cpu_9.conf
 vendor/etc/thermal-engine_gpu_2.conf
 vendor/etc/thermal_user_case.conf
 
-# Time services
-vendor/app/TimeService/TimeService.apk
-
 # Touchscreen firmware
 vendor/firmware/goodix_config.bin
 vendor/firmware/goodix_config.cfgb
