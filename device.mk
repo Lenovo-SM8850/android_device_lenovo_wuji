@@ -81,6 +81,7 @@ PRODUCT_PACKAGES += \
     ims-ext-common \
     ims_ext_common.xml \
     imsdaemon \
+    libsystem_health_mon2 \
     qcrilNrDb_vendor \
     qti-telephony-hidl-wrapper \
     qti-telephony-hidl-wrapper-prd \
