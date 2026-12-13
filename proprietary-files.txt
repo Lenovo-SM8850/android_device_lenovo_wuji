@@ -521,7 +521,6 @@ vendor/lib64/libhme.so
 vendor/lib64/libmfGhostDetection.so
 vendor/lib64/libofestriping.so
 vendor/lib64/libqfdadapter.so
-vendor/lib64/libqpt.so
 vendor/lib64/libqsegnet.so
 vendor/lib64/libwqe.so
 vendor/lib64/qtiPeripheralMgr.so
