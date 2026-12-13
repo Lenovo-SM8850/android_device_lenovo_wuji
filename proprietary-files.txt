@@ -536,7 +536,6 @@ vendor/etc/vintf/manifest/deviceinfo-saidl.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.data.connectionaidl.xml
 
 # Power and perf
-vendor/bin/hw/android.hardware.powerstats-service.qti
 vendor/lib64/liboffscreenpoweroptfeature.so
 vendor/lib64/libpsmoptfeature.so
 vendor/lib64/libqape_oem_ext.so
