@@ -32,6 +32,8 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/bin/hw/android.hardware.bluetooth@aidl-service-qti': blob_fixup()
+        .remove_needed('vendor.qti.hardware.fm@1.0.so'),
     'vendor/etc/init/fingerprint-gfcap.rc': blob_fixup()
         .regex_replace('    disabled\n',
                        '    class hal\n'
