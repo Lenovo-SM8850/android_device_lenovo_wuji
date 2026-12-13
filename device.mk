@@ -83,7 +83,6 @@ PRODUCT_PACKAGES += \
     imsdaemon \
     libSurfaceUtil_jni \
     libsystem_health_mon2 \
-    qcrilNrDb_vendor \
     qti-telephony-hidl-wrapper \
     qti-telephony-hidl-wrapper-prd \
     qti-telephony-utils \
