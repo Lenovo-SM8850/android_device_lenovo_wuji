@@ -2,16 +2,28 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Lenovo Tab Pen Pro 2: report the top button clicks as standard stylus keys
+# Tab Pen Pro 2: keep the barrel click on the Android notes path.
 key usage 0x0c0614   STYLUS_BUTTON_TAIL
-# Double click goes to the focused app.
-key usage 0x0c0601   MACRO_1
-key usage 0x0c0610   STYLUS_BUTTON_SECONDARY
-key usage 0x0c0611   STYLUS_BUTTON_TERTIARY
 
-# Barrel slide up
-key usage 0x0c0613   COPY
-# Barrel slide down
+# PenKeyHandler translates double click, triple click and long press.
+key usage 0x0c0601   MACRO_1
+key usage 0x0c0610   F13
+key usage 0x0c0611   F14
+
+# Barrel slide down and up
 key usage 0x0c0612   PASTE
-# Tail press
-key usage 0x0c0623   STYLUS_BUTTON_TAIL
+key usage 0x0c0613   COPY
+
+# Squeeze, hold, double squeeze and proximity transitions
+key usage 0x0c0616   F16
+key usage 0x0c0617   F17
+key usage 0x0c0618   F18
+key usage 0x0c0619   F19
+key usage 0x0c0620   F20
+key usage 0x0c0621   F21
+key usage 0x0c0622   F22
+
+# Tail press, release and swing
+key usage 0x0c0623   F15
+key usage 0x0c0624   F24
+key usage 0x0c0625   F23
