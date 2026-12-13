@@ -38,3 +38,9 @@ on property:sys.lenovo.pen.haptics=1
 
 on property:sys.lenovo.pen.haptics=0
     write /proc/haptics 0
+
+on property:sys.lenovo.pen.eraser=1
+    write /proc/pen_eraser 1
+
+on property:sys.lenovo.pen.eraser=0
+    write /proc/pen_eraser 0

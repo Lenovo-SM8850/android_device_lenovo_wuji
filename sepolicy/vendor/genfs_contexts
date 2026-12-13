@@ -1,3 +1,4 @@
+genfscon proc /pen_eraser u:object_r:vendor_proc_goodix_pen:s0
 genfscon proc /pen_type u:object_r:vendor_proc_goodix_pen:s0
 genfscon proc /pen_wakeup_mode u:object_r:vendor_proc_goodix_pen:s0
 
