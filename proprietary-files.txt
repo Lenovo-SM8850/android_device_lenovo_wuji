@@ -442,7 +442,6 @@ vendor/lib64/rfs/dsp/libsvdsp.so
 
 # Performance
 vendor/etc/init/init.qccvendor.rc
-vendor/etc/init/vendor.qsap.mpamsvc.rc
 
 # Pinned native libraries
 vendor/bin/cnd
@@ -509,9 +508,6 @@ vendor/etc/vintf/manifest/vendor.qti.hardware.data.connectionaidl.xml
 # Power and perf
 vendor/lib64/liboffscreenpoweroptfeature.so
 vendor/lib64/libpsmoptfeature.so
-
-# QAPE
-vendor/etc/seccomp_policy/qsap_qapeservice.policy
 
 # QCC
 vendor/bin/qcc-vendor
@@ -604,7 +600,6 @@ vendor/lib64/lib-rtpsl.so
 vendor/lib64/libdisp-aba.so
 vendor/lib64/libeai_fixed.so
 vendor/lib64/libeai_float.so
-vendor/lib64/libqesdk_qshsession.so
 vendor/lib64/libsession_compress_config.so
 vendor/lib64/libsession_voice_config.so
 vendor/lib64/libssd.so
