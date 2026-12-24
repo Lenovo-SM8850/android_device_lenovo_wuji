@@ -589,7 +589,6 @@ vendor/bin/diag-router
 vendor/bin/hexlpservice
 vendor/bin/port-bridge
 vendor/bin/sec_nvm
-vendor/bin/shsusrd
 vendor/bin/spdaemon
 vendor/bin/wifi_qos_daemon
 vendor/etc/mmi/layout/main.xml
