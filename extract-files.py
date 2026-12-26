@@ -41,6 +41,8 @@ blob_fixups: blob_fixups_user_type = {
                        '    interface aidl vendor.goodix.hardware.biometrics.fingerprint.cap.IGoodixFingerprintDaemon/default\n')
         .regex_replace('0777', '0660')
         .regex_replace('on property:sys.boot_completed=1\n    start vendor.fingerprint-gf\n', ''),
+    'vendor/etc/seccomp_policy/qcrilnr@2.0.policy': blob_fixup()
+        .add_line_if_missing('execveat: 1'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
