@@ -39,3 +39,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildUsername=buildslave \
     DeviceName=TB324ZC \
     DeviceProduct=TB324ZC_PRC
+
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.product.name=TB324ZC_PRC
