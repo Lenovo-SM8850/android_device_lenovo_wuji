@@ -5,4 +5,7 @@
 <resources>
     <!-- Match the stock visible AOD session duration, including while charging. -->
     <integer name="config_dozeAodTimeoutMillis">6000</integer>
+
+    <!-- Whether the navigation bar content is shifted along with the status bar content. -->
+    <bool name="config_navigationBarBurnInProtection">true</bool>
 </resources>

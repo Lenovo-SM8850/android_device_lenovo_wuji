@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Whether the content of the taskbar moves by a few pixels every minute against OLED
+         burn-in. -->
+    <bool name="config_taskbarBurnInProtection">true</bool>
+</resources>
