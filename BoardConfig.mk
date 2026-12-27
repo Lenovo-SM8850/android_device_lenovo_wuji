@@ -11,6 +11,9 @@ include device/lenovo/sm8850-common/BoardConfigCommon.mk
 # Assert
 TARGET_OTA_ASSERT_DEVICE := wuji,TB324ZC
 
+# Bootloader
+TARGET_BOOTLOADER_BOARD_NAME := wuji_prc_consumer_5G
+
 # Display
 TARGET_SCREEN_DENSITY := 360
 
