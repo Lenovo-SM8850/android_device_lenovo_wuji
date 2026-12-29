@@ -47,9 +47,7 @@ vendor/lib64/hw/android.hardware.bluetooth.ranging@aidl-impl-qti.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@aidl-impl.so
 
 # Camera
-vendor/firmware/CAMERA_ICP.elf
 vendor/firmware/CAMERA_ICP.mbn
-vendor/firmware/CAMERA_ICP_1.elf
 vendor/firmware/CAMERA_ICP_1.mbn
 vendor/lib64/camera/com.qti.sensor.s5kjns_qtech_main.so
 vendor/lib64/camera/com.qti.sensor.sc820acs_ofilm_front.so
@@ -302,9 +300,7 @@ vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint.cap.so
 # Firmware
 vendor/firmware/evass.mbn
 vendor/firmware/gen80200_zap.mbn
-vendor/firmware/vpu40_1v.mbn
 vendor/firmware/vpu40_2v.mbn
-vendor/firmware/vpu40_2v_v1.mbn
 
 # Init
 vendor/etc/init/hexlpservice.rc
@@ -323,19 +319,12 @@ vendor/bin/lowi-server
 vendor/lib64/vendor.qti.gnss-service.so
 
 # Media
-vendor/etc/media_canoe_v3/video_system_specs.json
-vendor/etc/media_codecs_canoe_v3.xml
-vendor/etc/media_codecs_canoe_v3_vendor.xml
 vendor/etc/media_codecs_performance_canoe_sku1_vendor.xml
 vendor/etc/media_codecs_performance_canoe_sku2_vendor.xml
 vendor/etc/media_codecs_performance_canoe_sku3.xml
 vendor/etc/media_codecs_performance_canoe_v1.xml
 vendor/etc/media_codecs_performance_canoe_v1_vendor.xml
 vendor/etc/media_codecs_performance_canoe_v2.xml
-vendor/etc/media_codecs_performance_canoe_v3.xml
-vendor/etc/media_codecs_performance_canoe_v3_vendor.xml
-vendor/etc/media_profiles_canoe_v3.xml
-vendor/etc/media_profiles_vendor.xml
 vendor/lib64/libqc2vppfilter.so
 vendor/lib64/libvideooptfeature.so
 vendor/lib64/rfs/dsp/libvpp_svc_skel.so
@@ -364,7 +353,6 @@ system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk;PRESIGNED
 vendor/bin/hw/qcrilNrd
 vendor/etc/data/dsi_config.xml
 vendor/etc/init/qcrilNrd.rc
-vendor/etc/permissions/noRil/apq_excluded_telephony_features.xml
 vendor/etc/seccomp_policy/qcrilnr@2.0.policy
 vendor/etc/vintf/manifest/android.hardware.radio.config.xml
 vendor/etc/vintf/manifest/android.hardware.radio.data.xml
@@ -436,11 +424,9 @@ vendor/lib64/libQnnGpu.so
 vendor/lib64/libQnnHtp.so
 vendor/lib64/libQnnHtpPrepare.so
 vendor/lib64/libQnnHtpV81Stub.so
-vendor/lib64/libQnnNetRunDirectV81Skel.so
 vendor/lib64/rfs/dsp/libnsp_ipc_cdsp_skel.so
 vendor/lib64/rfs/dsp/libnspextensioncopyprovider.so
 vendor/lib64/rfs/dsp/libnspextensiongenericqnnprovider.so
-vendor/lib64/rfs/dsp/libnspextensionsuperresolutionprovider.so
 vendor/lib64/rfs/dsp/libsvdsp.so
 
 # Performance
