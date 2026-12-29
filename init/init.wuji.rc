@@ -33,6 +33,10 @@
 import /vendor/etc/init/hw/init.lenovo.rc
 
 on post-fs-data
+    copy /vendor/etc/qcril_database/qcrilNr.db /data/vendor/radio/qcrilNr_prebuilt.db
+    chown radio radio /data/vendor/radio/qcrilNr_prebuilt.db
+    chmod 0660 /data/vendor/radio/qcrilNr_prebuilt.db
+
     wait_for_prop init.svc.vendor.modprobe stopped
     chown system system /sys/bus/platform/devices/soc:goodix_fp/goodix_fp/goodix/fp_nav_switch
     chown system system /sys/bus/platform/devices/soc:goodix_fp/goodix_fp/goodix/fp_suspend
