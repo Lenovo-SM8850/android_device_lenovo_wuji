@@ -43,6 +43,9 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('on property:sys.boot_completed=1\n    start vendor.fingerprint-gf\n', ''),
     'vendor/etc/seccomp_policy/qcrilnr@2.0.policy': blob_fixup()
         .add_line_if_missing('execveat: 1'),
+    'vendor/lib64/hw/camera.qcom.core.so': blob_fixup()
+        .patch_file('blob-patches/camera.qcom.core.py')
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
