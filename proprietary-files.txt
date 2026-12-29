@@ -603,4 +603,3 @@ vendor/lib64/liboemcrypto.so
 
 # WLAN
 vendor/etc/vintf/manifest/vendor.qti.hardware.data.iwlandata.xml
-vendor/etc/wifi/vendor_cmd.xml
