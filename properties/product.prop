@@ -3,5 +3,19 @@ ro.product.device_for_attestation=TB324ZC
 ro.product.model_for_attestation=TB324ZC
 ro.product.name_for_attestation=TB324ZC
 
+# Build identity
+ro.build.display.id=TB324ZC_CN_OPEN_USER_Q00029.0_A17_ZUXOS_2.5.10.155_ST_261210
+ro.bootimage.build.version.incremental=eng.builds
+ro.odm.build.id=BQ2A.251217.002-BP2A.250705.008
+ro.odm.build.version.incremental=eng.builds
+ro.system.build.version.incremental=eng.builds
+ro.system_dlkm.build.id=BQ2A.251217.002-BP2A.250705.008
+ro.system_dlkm.build.version.incremental=eng.builds
+ro.system_ext.build.version.incremental=eng.builds
+ro.vendor.build.id=BQ2A.251217.002-BP2A.250705.008
+ro.vendor.build.version.incremental=eng.builds
+ro.vendor_dlkm.build.id=BQ2A.251217.002-BP2A.250705.008
+ro.vendor_dlkm.build.version.incremental=eng.builds
+
 # Device name
 ro.product.marketname=Lenovo Legion Tab 5G
