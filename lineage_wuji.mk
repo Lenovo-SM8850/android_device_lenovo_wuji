@@ -31,8 +31,8 @@ PRODUCT_SYSTEM_DEVICE := TB324ZC
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="TB324ZC-user 17 CQ2A.260712.001 eng.builds release-keys" \
-    BuildFingerprint=Lenovo/TB324ZC_PRC/TB324ZC:17/CQ2A.260712.001/ZUXOS_2.5.10.116_261126_PRC:user/release-keys \
+    BuildFingerprint=Lenovo/TB324ZC_PRC/TB324ZC:17/CQ2A.260712.001/ZUXOS_2.5.10.155_261210_PRC:user/release-keys \
     BuildId=CQ2A.260712.001 \
-    BuildSystemFingerprint=Lenovo/TB324ZC_PRC/TB324ZC:17/CQ2A.260712.001/ZUXOS_2.5.10.116_261126_PRC:user/release-keys \
+    BuildSystemFingerprint=Lenovo/TB324ZC_PRC/TB324ZC:17/CQ2A.260712.001/ZUXOS_2.5.10.155_261210_PRC:user/release-keys \
     DeviceName=TB324ZC \
     DeviceProduct=TB324ZC_PRC

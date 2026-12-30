@@ -21,7 +21,7 @@ def blob_fixup(
     path = Path(file_path)
     data = bytearray(path.read_bytes())
     if hashlib.sha256(data[0x2c4000:0x13e0234]).hexdigest() != (
-        '04b64f96a232545d3c9c2ae0c0214231de2fe7bced23e163f9f790f3c164c4a9'
+        '5adbdaee56db40f206d527358b3496043a9527a95910bb9403570c61ca12377e'
     ):
         raise ValueError(f'{file.dst}: unexpected or already patched CamX .text')
 
