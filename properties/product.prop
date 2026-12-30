@@ -5,6 +5,7 @@ ro.product.name_for_attestation=TB324ZC
 
 # Build identity
 ro.build.display.id=TB324ZC_CN_OPEN_USER_Q00029.0_A17_ZUXOS_2.5.10.155_ST_261210
+ro.build.version.incremental_for_gms=TB324ZC_CN_OPEN_USER_Q00029.0_A17_ZUXOS_2.5.10.155_ST_261210
 ro.bootimage.build.version.incremental=eng.builds
 ro.odm.build.id=BQ2A.251217.002-BP2A.250705.008
 ro.odm.build.version.incremental=eng.builds
